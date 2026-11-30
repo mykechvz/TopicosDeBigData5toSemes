@@ -1,0 +1,1926 @@
+categoria,clase,borough,mes,fecha_mes,violaciones
+Puertas y ventanas,C - Inmediatamente peligrosa,BROOKLYN,7,2025-07-01,2064
+Moho,A - No peligrosa,MANHATTAN,7,2025-07-01,235
+Pintura y yeso,A - No peligrosa,STATEN ISLAND,7,2025-07-01,89
+Puertas y ventanas,B - Peligrosa,BRONX,8,2025-08-01,1871
+Calefacción,A - No peligrosa,MANHATTAN,8,2025-08-01,52
+Administrativa,A - No peligrosa,MANHATTAN,8,2025-08-01,104
+Moho,B - Peligrosa,MANHATTAN,8,2025-08-01,434
+Pintura y yeso,C - Inmediatamente peligrosa,MANHATTAN,8,2025-08-01,128
+Plomería y agua,B - Peligrosa,BRONX,9,2025-09-01,2365
+Plagas,C - Inmediatamente peligrosa,BRONX,9,2025-09-01,2043
+Seguridad contra incendios,B - Peligrosa,BROOKLYN,9,2025-09-01,2200
+Moho,C - Inmediatamente peligrosa,BRONX,9,2025-09-01,95
+Plagas,A - No peligrosa,MANHATTAN,7,2025-07-01,1
+Pintura y yeso,B - Peligrosa,BRONX,3,2025-03-01,2152
+Moho,A - No peligrosa,BROOKLYN,3,2025-03-01,387
+Pintura y yeso,A - No peligrosa,STATEN ISLAND,3,2025-03-01,73
+Seguridad contra incendios,C - Inmediatamente peligrosa,STATEN ISLAND,3,2025-03-01,23
+Plagas,C - Inmediatamente peligrosa,BRONX,4,2025-04-01,2231
+Seguridad contra incendios,B - Peligrosa,BRONX,4,2025-04-01,2423
+Moho,B - Peligrosa,BRONX,4,2025-04-01,639
+Pintura con plomo,C - Inmediatamente peligrosa,BROOKLYN,4,2025-04-01,717
+Administrativa,B - Peligrosa,QUEENS,4,2025-04-01,19
+Administrativa,Otra,BRONX,4,2025-04-01,43
+Eléctrico,A - No peligrosa,MANHATTAN,4,2025-04-01,20
+Puertas y ventanas,C - Inmediatamente peligrosa,BRONX,5,2025-05-01,1969
+Administrativa,A - No peligrosa,BROOKLYN,5,2025-05-01,305
+Calefacción,B - Peligrosa,MANHATTAN,5,2025-05-01,38
+Eléctrico,A - No peligrosa,BRONX,3,2025-03-01,114
+Otra,Otra,BRONX,4,2025-04-01,16
+Moho,C - Inmediatamente peligrosa,STATEN ISLAND,3,2025-03-01,2
+Plomería y agua,C - Inmediatamente peligrosa,BROOKLYN,1,2025-01-01,1583
+Otra,B - Peligrosa,BROOKLYN,1,2025-01-01,1459
+Pintura con plomo,B - Peligrosa,BROOKLYN,1,2025-01-01,82
+Eléctrico,C - Inmediatamente peligrosa,MANHATTAN,1,2025-01-01,18
+Calefacción,C - Inmediatamente peligrosa,MANHATTAN,2,2025-02-01,856
+Puertas y ventanas,A - No peligrosa,BROOKLYN,2,2025-02-01,168
+Puertas y ventanas,A - No peligrosa,BRONX,2,2025-02-01,266
+Puertas y ventanas,C - Inmediatamente peligrosa,STATEN ISLAND,1,2025-01-01,114
+Otra,Otra,STATEN ISLAND,2,2025-02-01,4
+Pintura y yeso,B - Peligrosa,BROOKLYN,10,2025-10-01,1528
+Plomería y agua,A - No peligrosa,BROOKLYN,10,2025-10-01,455
+Pintura con plomo,B - Peligrosa,QUEENS,11,2025-11-01,28
+Calefacción,B - Peligrosa,STATEN ISLAND,10,2025-10-01,17
+Pintura y yeso,C - Inmediatamente peligrosa,STATEN ISLAND,11,2025-11-01,23
+Puertas y ventanas,B - Peligrosa,BROOKLYN,6,2025-06-01,961
+Plomería y agua,A - No peligrosa,BRONX,6,2025-06-01,369
+Plagas,A - No peligrosa,BROOKLYN,6,2025-06-01,38384
+Administrativa,B - Peligrosa,BROOKLYN,6,2025-06-01,23
+Administrativa,B - Peligrosa,QUEENS,6,2025-06-01,17
+Puertas y ventanas,B - Peligrosa,MANHATTAN,12,2025-12-01,499
+Plagas,C - Inmediatamente peligrosa,BROOKLYN,12,2025-12-01,1564
+Calefacción,A - No peligrosa,QUEENS,12,2025-12-01,22
+Eléctrico,B - Peligrosa,STATEN ISLAND,12,2025-12-01,38
+Otra,Otra,BROOKLYN,12,2025-12-01,33
+Pintura con plomo,B - Peligrosa,QUEENS,12,2025-12-01,12
+Plomería y agua,B - Peligrosa,BROOKLYN,7,2025-07-01,1797
+Plomería y agua,B - Peligrosa,STATEN ISLAND,7,2025-07-01,140
+Administrativa,A - No peligrosa,MANHATTAN,7,2025-07-01,63
+Administrativa,A - No peligrosa,BROOKLYN,8,2025-08-01,269
+Pintura con plomo,C - Inmediatamente peligrosa,BRONX,8,2025-08-01,629
+Pintura y yeso,A - No peligrosa,QUEENS,9,2025-09-01,634
+Pintura y yeso,C - Inmediatamente peligrosa,BROOKLYN,9,2025-09-01,154
+Calefacción,B - Peligrosa,QUEENS,9,2025-09-01,28
+Plagas,B - Peligrosa,BRONX,9,2025-09-01,166
+Calefacción,A - No peligrosa,STATEN ISLAND,9,2025-09-01,3
+Administrativa,Otra,STATEN ISLAND,8,2025-08-01,12
+Eléctrico,C - Inmediatamente peligrosa,STATEN ISLAND,7,2025-07-01,5
+Administrativa,Otra,MANHATTAN,9,2025-09-01,4
+Calefacción,A - No peligrosa,BRONX,3,2025-03-01,102
+Seguridad contra incendios,B - Peligrosa,MANHATTAN,3,2025-03-01,968
+Pintura y yeso,C - Inmediatamente peligrosa,BRONX,3,2025-03-01,270
+Plomería y agua,A - No peligrosa,BROOKLYN,3,2025-03-01,337
+Seguridad contra incendios,B - Peligrosa,BROOKLYN,4,2025-04-01,1986
+Plomería y agua,A - No peligrosa,BRONX,4,2025-04-01,429
+Plagas,B - Peligrosa,BROOKLYN,4,2025-04-01,166
+Administrativa,Otra,BROOKLYN,4,2025-04-01,42
+Plagas,C - Inmediatamente peligrosa,STATEN ISLAND,4,2025-04-01,69
+Moho,C - Inmediatamente peligrosa,BROOKLYN,4,2025-04-01,84
+Calefacción,A - No peligrosa,MANHATTAN,3,2025-03-01,36
+Administrativa,A - No peligrosa,STATEN ISLAND,4,2025-04-01,12
+Administrativa,B - Peligrosa,QUEENS,5,2025-05-01,9
+Administrativa,B - Peligrosa,STATEN ISLAND,3,2025-03-01,1
+Calefacción,A - No peligrosa,STATEN ISLAND,4,2025-04-01,2
+Plagas,C - Inmediatamente peligrosa,QUEENS,1,2025-01-01,422
+Otra,C - Inmediatamente peligrosa,BROOKLYN,1,2025-01-01,377
+Pintura y yeso,C - Inmediatamente peligrosa,BROOKLYN,1,2025-01-01,216
+Pintura y yeso,A - No peligrosa,BRONX,1,2025-01-01,1644
+Plagas,A - No peligrosa,BRONX,1,2025-01-01,34
+Pintura con plomo,C - Inmediatamente peligrosa,BROOKLYN,1,2025-01-01,548
+Administrativa,Otra,BRONX,1,2025-01-01,47
+Plagas,B - Peligrosa,STATEN ISLAND,1,2025-01-01,45
+Calefacción,B - Peligrosa,QUEENS,1,2025-01-01,39
+Administrativa,B - Peligrosa,STATEN ISLAND,2,2025-02-01,2
+Administrativa,B - Peligrosa,MANHATTAN,1,2025-01-01,2
+Otra,B - Peligrosa,BRONX,10,2025-10-01,2144
+Pintura y yeso,B - Peligrosa,STATEN ISLAND,10,2025-10-01,117
+Plagas,C - Inmediatamente peligrosa,MANHATTAN,11,2025-11-01,795
+Puertas y ventanas,C - Inmediatamente peligrosa,QUEENS,11,2025-11-01,1173
+Otra,B - Peligrosa,STATEN ISLAND,11,2025-11-01,162
+Moho,C - Inmediatamente peligrosa,MANHATTAN,11,2025-11-01,37
+Moho,C - Inmediatamente peligrosa,QUEENS,11,2025-11-01,30
+Otra,A - No peligrosa,STATEN ISLAND,11,2025-11-01,17
+Otra,Otra,BRONX,11,2025-11-01,33
+Administrativa,B - Peligrosa,QUEENS,11,2025-11-01,8
+Plomería y agua,C - Inmediatamente peligrosa,MANHATTAN,6,2025-06-01,519
+Otra,B - Peligrosa,MANHATTAN,6,2025-06-01,942
+Eléctrico,A - No peligrosa,BROOKLYN,6,2025-06-01,53
+Seguridad contra incendios,A - No peligrosa,QUEENS,6,2025-06-01,169
+Calefacción,B - Peligrosa,QUEENS,6,2025-06-01,19
+Puertas y ventanas,B - Peligrosa,BROOKLYN,12,2025-12-01,1130
+Pintura y yeso,C - Inmediatamente peligrosa,MANHATTAN,12,2025-12-01,82
+Puertas y ventanas,A - No peligrosa,MANHATTAN,12,2025-12-01,124
+Moho,A - No peligrosa,MANHATTAN,12,2025-12-01,181
+Plagas,B - Peligrosa,BROOKLYN,12,2025-12-01,144
+Otra,Otra,STATEN ISLAND,12,2025-12-01,1
+Calefacción,A - No peligrosa,BROOKLYN,7,2025-07-01,140
+Eléctrico,A - No peligrosa,QUEENS,7,2025-07-01,16
+Pintura y yeso,A - No peligrosa,QUEENS,8,2025-08-01,546
+Pintura y yeso,C - Inmediatamente peligrosa,BRONX,8,2025-08-01,220
+Seguridad contra incendios,B - Peligrosa,BRONX,8,2025-08-01,2735
+Seguridad contra incendios,C - Inmediatamente peligrosa,BRONX,8,2025-08-01,600
+Plagas,C - Inmediatamente peligrosa,BROOKLYN,8,2025-08-01,1299
+Pintura y yeso,B - Peligrosa,QUEENS,8,2025-08-01,449
+Calefacción,B - Peligrosa,MANHATTAN,8,2025-08-01,57
+Otra,C - Inmediatamente peligrosa,BROOKLYN,8,2025-08-01,279
+Plomería y agua,A - No peligrosa,STATEN ISLAND,8,2025-08-01,40
+Pintura y yeso,C - Inmediatamente peligrosa,BRONX,9,2025-09-01,272
+Pintura y yeso,C - Inmediatamente peligrosa,QUEENS,9,2025-09-01,53
+Calefacción,A - No peligrosa,BRONX,9,2025-09-01,85
+Eléctrico,B - Peligrosa,STATEN ISLAND,9,2025-09-01,35
+Pintura y yeso,C - Inmediatamente peligrosa,STATEN ISLAND,7,2025-07-01,11
+Eléctrico,C - Inmediatamente peligrosa,QUEENS,7,2025-07-01,40
+Calefacción,A - No peligrosa,STATEN ISLAND,7,2025-07-01,7
+Moho,A - No peligrosa,BRONX,3,2025-03-01,636
+Eléctrico,A - No peligrosa,BROOKLYN,3,2025-03-01,58
+Calefacción,A - No peligrosa,MANHATTAN,4,2025-04-01,50
+Moho,A - No peligrosa,BRONX,4,2025-04-01,597
+Eléctrico,A - No peligrosa,BRONX,4,2025-04-01,90
+Calefacción,B - Peligrosa,QUEENS,4,2025-04-01,24
+Pintura y yeso,A - No peligrosa,BROOKLYN,5,2025-05-01,1525
+Puertas y ventanas,B - Peligrosa,MANHATTAN,5,2025-05-01,569
+Otra,A - No peligrosa,QUEENS,5,2025-05-01,268
+Pintura y yeso,B - Peligrosa,STATEN ISLAND,5,2025-05-01,96
+Calefacción,B - Peligrosa,QUEENS,5,2025-05-01,35
+Pintura con plomo,B - Peligrosa,MANHATTAN,4,2025-04-01,19
+Calefacción,C - Inmediatamente peligrosa,BRONX,1,2025-01-01,2589
+Eléctrico,B - Peligrosa,QUEENS,1,2025-01-01,147
+Puertas y ventanas,A - No peligrosa,BROOKLYN,1,2025-01-01,136
+Otra,B - Peligrosa,MANHATTAN,2,2025-02-01,612
+Puertas y ventanas,C - Inmediatamente peligrosa,BROOKLYN,2,2025-02-01,1875
+Eléctrico,B - Peligrosa,BROOKLYN,2,2025-02-01,401
+Moho,B - Peligrosa,BRONX,2,2025-02-01,561
+Plagas,B - Peligrosa,BROOKLYN,2,2025-02-01,131
+Plagas,B - Peligrosa,MANHATTAN,2,2025-02-01,10
+Otra,C - Inmediatamente peligrosa,QUEENS,2,2025-02-01,66
+Eléctrico,A - No peligrosa,BROOKLYN,2,2025-02-01,50
+Puertas y ventanas,A - No peligrosa,QUEENS,2,2025-02-01,69
+Pintura y yeso,C - Inmediatamente peligrosa,QUEENS,1,2025-01-01,68
+Plagas,C - Inmediatamente peligrosa,BRONX,10,2025-10-01,2261
+Puertas y ventanas,C - Inmediatamente peligrosa,BRONX,10,2025-10-01,2787
+Moho,B - Peligrosa,BROOKLYN,10,2025-10-01,434
+Administrativa,A - No peligrosa,QUEENS,10,2025-10-01,118
+Plomería y agua,B - Peligrosa,MANHATTAN,11,2025-11-01,947
+Otra,B - Peligrosa,BRONX,11,2025-11-01,1538
+Eléctrico,B - Peligrosa,BROOKLYN,11,2025-11-01,494
+Eléctrico,A - No peligrosa,QUEENS,11,2025-11-01,24
+Administrativa,Otra,QUEENS,10,2025-10-01,63
+Moho,C - Inmediatamente peligrosa,QUEENS,10,2025-10-01,20
+Plomería y agua,A - No peligrosa,STATEN ISLAND,11,2025-11-01,32
+Plagas,A - No peligrosa,BRONX,10,2025-10-01,1
+Seguridad contra incendios,B - Peligrosa,MANHATTAN,6,2025-06-01,1367
+Otra,C - Inmediatamente peligrosa,QUEENS,6,2025-06-01,108
+Pintura y yeso,A - No peligrosa,QUEENS,12,2025-12-01,559
+Eléctrico,A - No peligrosa,BRONX,12,2025-12-01,45
+Puertas y ventanas,A - No peligrosa,STATEN ISLAND,12,2025-12-01,24
+Plagas,C - Inmediatamente peligrosa,BROOKLYN,7,2025-07-01,1415
+Puertas y ventanas,C - Inmediatamente peligrosa,MANHATTAN,8,2025-08-01,1254
+Seguridad contra incendios,B - Peligrosa,MANHATTAN,8,2025-08-01,1767
+Plagas,C - Inmediatamente peligrosa,QUEENS,8,2025-08-01,461
+Eléctrico,B - Peligrosa,MANHATTAN,8,2025-08-01,404
+Puertas y ventanas,A - No peligrosa,BROOKLYN,8,2025-08-01,130
+Puertas y ventanas,C - Inmediatamente peligrosa,BRONX,9,2025-09-01,2095
+Seguridad contra incendios,C - Inmediatamente peligrosa,BRONX,9,2025-09-01,580
+Eléctrico,B - Peligrosa,QUEENS,9,2025-09-01,167
+Pintura con plomo,C - Inmediatamente peligrosa,STATEN ISLAND,9,2025-09-01,4
+Seguridad contra incendios,B - Peligrosa,BRONX,3,2025-03-01,2506
+Otra,B - Peligrosa,QUEENS,3,2025-03-01,455
+Moho,B - Peligrosa,MANHATTAN,3,2025-03-01,201
+Moho,B - Peligrosa,QUEENS,4,2025-04-01,192
+Eléctrico,C - Inmediatamente peligrosa,BRONX,4,2025-04-01,114
+Pintura con plomo,C - Inmediatamente peligrosa,STATEN ISLAND,4,2025-04-01,19
+Plomería y agua,A - No peligrosa,STATEN ISLAND,5,2025-05-01,28
+Otra,A - No peligrosa,STATEN ISLAND,4,2025-04-01,22
+Calefacción,A - No peligrosa,QUEENS,3,2025-03-01,24
+Seguridad contra incendios,B - Peligrosa,QUEENS,1,2025-01-01,833
+Pintura y yeso,A - No peligrosa,STATEN ISLAND,1,2025-01-01,70
+Puertas y ventanas,A - No peligrosa,STATEN ISLAND,1,2025-01-01,19
+Seguridad contra incendios,C - Inmediatamente peligrosa,QUEENS,2,2025-02-01,264
+Eléctrico,C - Inmediatamente peligrosa,STATEN ISLAND,2,2025-02-01,6
+Seguridad contra incendios,C - Inmediatamente peligrosa,BROOKLYN,2,2025-02-01,594
+Pintura con plomo,C - Inmediatamente peligrosa,BRONX,2,2025-02-01,719
+Administrativa,A - No peligrosa,BROOKLYN,2,2025-02-01,186
+Moho,B - Peligrosa,QUEENS,2,2025-02-01,136
+Calefacción,A - No peligrosa,STATEN ISLAND,1,2025-01-01,2
+Plagas,B - Peligrosa,MANHATTAN,1,2025-01-01,13
+Pintura y yeso,B - Peligrosa,BRONX,10,2025-10-01,1836
+Eléctrico,B - Peligrosa,MANHATTAN,10,2025-10-01,302
+Otra,B - Peligrosa,MANHATTAN,10,2025-10-01,860
+Pintura y yeso,B - Peligrosa,BRONX,11,2025-11-01,1483
+Puertas y ventanas,A - No peligrosa,MANHATTAN,11,2025-11-01,124
+Moho,A - No peligrosa,BRONX,11,2025-11-01,466
+Pintura con plomo,B - Peligrosa,MANHATTAN,10,2025-10-01,8
+Plagas,C - Inmediatamente peligrosa,MANHATTAN,6,2025-06-01,890
+Seguridad contra incendios,C - Inmediatamente peligrosa,QUEENS,6,2025-06-01,271
+Seguridad contra incendios,A - No peligrosa,BRONX,6,2025-06-01,268
+Otra,C - Inmediatamente peligrosa,BROOKLYN,6,2025-06-01,261
+Administrativa,B - Peligrosa,BRONX,6,2025-06-01,24
+Pintura con plomo,C - Inmediatamente peligrosa,STATEN ISLAND,6,2025-06-01,12
+Plomería y agua,A - No peligrosa,MANHATTAN,12,2025-12-01,157
+Plagas,C - Inmediatamente peligrosa,BRONX,12,2025-12-01,1653
+Eléctrico,B - Peligrosa,BRONX,12,2025-12-01,453
+Pintura y yeso,A - No peligrosa,STATEN ISLAND,12,2025-12-01,52
+Administrativa,B - Peligrosa,QUEENS,12,2025-12-01,21
+Pintura con plomo,B - Peligrosa,BROOKLYN,7,2025-07-01,88
+Otra,C - Inmediatamente peligrosa,QUEENS,8,2025-08-01,123
+Otra,A - No peligrosa,STATEN ISLAND,8,2025-08-01,26
+Seguridad contra incendios,C - Inmediatamente peligrosa,STATEN ISLAND,8,2025-08-01,34
+Seguridad contra incendios,A - No peligrosa,STATEN ISLAND,9,2025-09-01,28
+Moho,A - No peligrosa,BROOKLYN,9,2025-09-01,448
+Pintura y yeso,C - Inmediatamente peligrosa,MANHATTAN,9,2025-09-01,90
+Eléctrico,C - Inmediatamente peligrosa,QUEENS,9,2025-09-01,23
+Otra,C - Inmediatamente peligrosa,STATEN ISLAND,9,2025-09-01,16
+Otra,C - Inmediatamente peligrosa,STATEN ISLAND,7,2025-07-01,8
+Plagas,A - No peligrosa,QUEENS,9,2025-09-01,5
+Calefacción,B - Peligrosa,BROOKLYN,3,2025-03-01,110
+Seguridad contra incendios,C - Inmediatamente peligrosa,BROOKLYN,4,2025-04-01,605
+Puertas y ventanas,B - Peligrosa,BRONX,4,2025-04-01,1478
+Plagas,B - Peligrosa,STATEN ISLAND,4,2025-04-01,35
+Otra,B - Peligrosa,MANHATTAN,5,2025-05-01,885
+Seguridad contra incendios,B - Peligrosa,BRONX,5,2025-05-01,2182
+Moho,A - No peligrosa,QUEENS,5,2025-05-01,175
+Moho,C - Inmediatamente peligrosa,MANHATTAN,3,2025-03-01,35
+Calefacción,C - Inmediatamente peligrosa,STATEN ISLAND,5,2025-05-01,3
+Pintura con plomo,C - Inmediatamente peligrosa,STATEN ISLAND,3,2025-03-01,17
+Administrativa,B - Peligrosa,STATEN ISLAND,4,2025-04-01,1
+Seguridad contra incendios,B - Peligrosa,BRONX,1,2025-01-01,2633
+Pintura con plomo,C - Inmediatamente peligrosa,BRONX,1,2025-01-01,751
+Moho,A - No peligrosa,BROOKLYN,1,2025-01-01,478
+Plagas,B - Peligrosa,BRONX,1,2025-01-01,160
+Plagas,C - Inmediatamente peligrosa,STATEN ISLAND,1,2025-01-01,123
+Plagas,C - Inmediatamente peligrosa,BROOKLYN,2,2025-02-01,1361
+Plagas,C - Inmediatamente peligrosa,MANHATTAN,2,2025-02-01,692
+Plomería y agua,C - Inmediatamente peligrosa,MANHATTAN,2,2025-02-01,695
+Plomería y agua,A - No peligrosa,QUEENS,2,2025-02-01,134
+Moho,B - Peligrosa,STATEN ISLAND,2,2025-02-01,29
+Seguridad contra incendios,A - No peligrosa,QUEENS,10,2025-10-01,152
+Puertas y ventanas,A - No peligrosa,BRONX,10,2025-10-01,212
+Calefacción,C - Inmediatamente peligrosa,BROOKLYN,10,2025-10-01,497
+Seguridad contra incendios,B - Peligrosa,MANHATTAN,11,2025-11-01,1107
+Calefacción,C - Inmediatamente peligrosa,QUEENS,11,2025-11-01,432
+Plomería y agua,A - No peligrosa,BROOKLYN,11,2025-11-01,392
+Pintura con plomo,C - Inmediatamente peligrosa,BROOKLYN,11,2025-11-01,541
+Administrativa,A - No peligrosa,MANHATTAN,11,2025-11-01,83
+Seguridad contra incendios,C - Inmediatamente peligrosa,STATEN ISLAND,10,2025-10-01,14
+Seguridad contra incendios,C - Inmediatamente peligrosa,BRONX,6,2025-06-01,507
+Plagas,B - Peligrosa,QUEENS,6,2025-06-01,93
+Seguridad contra incendios,B - Peligrosa,MANHATTAN,12,2025-12-01,1101
+Pintura y yeso,C - Inmediatamente peligrosa,QUEENS,12,2025-12-01,58
+Plagas,C - Inmediatamente peligrosa,MANHATTAN,7,2025-07-01,704
+Puertas y ventanas,B - Peligrosa,STATEN ISLAND,7,2025-07-01,103
+Otra,B - Peligrosa,STATEN ISLAND,7,2025-07-01,143
+Plomería y agua,C - Inmediatamente peligrosa,BRONX,7,2025-07-01,653
+Moho,C - Inmediatamente peligrosa,MANHATTAN,7,2025-07-01,33
+Eléctrico,A - No peligrosa,BRONX,8,2025-08-01,114
+Otra,A - No peligrosa,BRONX,8,2025-08-01,704
+Administrativa,Otra,QUEENS,8,2025-08-01,38
+Administrativa,A - No peligrosa,STATEN ISLAND,9,2025-09-01,25
+Eléctrico,A - No peligrosa,STATEN ISLAND,9,2025-09-01,16
+Eléctrico,C - Inmediatamente peligrosa,BROOKLYN,9,2025-09-01,86
+Pintura con plomo,B - Peligrosa,STATEN ISLAND,8,2025-08-01,7
+Pintura con plomo,C - Inmediatamente peligrosa,BROOKLYN,3,2025-03-01,631
+Puertas y ventanas,B - Peligrosa,BROOKLYN,3,2025-03-01,996
+Pintura y yeso,A - No peligrosa,BRONX,4,2025-04-01,1872
+Moho,A - No peligrosa,MANHATTAN,4,2025-04-01,168
+Pintura y yeso,A - No peligrosa,BROOKLYN,4,2025-04-01,1680
+Puertas y ventanas,C - Inmediatamente peligrosa,QUEENS,4,2025-04-01,967
+Calefacción,C - Inmediatamente peligrosa,BROOKLYN,4,2025-04-01,503
+Seguridad contra incendios,A - No peligrosa,QUEENS,4,2025-04-01,168
+Otra,A - No peligrosa,BRONX,5,2025-05-01,609
+Calefacción,C - Inmediatamente peligrosa,QUEENS,1,2025-01-01,686
+Calefacción,B - Peligrosa,MANHATTAN,1,2025-01-01,51
+Administrativa,A - No peligrosa,QUEENS,1,2025-01-01,153
+Plomería y agua,B - Peligrosa,STATEN ISLAND,1,2025-01-01,154
+Calefacción,C - Inmediatamente peligrosa,QUEENS,2,2025-02-01,361
+Seguridad contra incendios,A - No peligrosa,MANHATTAN,2,2025-02-01,48
+Calefacción,B - Peligrosa,STATEN ISLAND,2,2025-02-01,9
+Plomería y agua,C - Inmediatamente peligrosa,BROOKLYN,10,2025-10-01,1146
+Seguridad contra incendios,B - Peligrosa,BRONX,10,2025-10-01,2850
+Moho,B - Peligrosa,MANHATTAN,10,2025-10-01,271
+Plomería y agua,A - No peligrosa,QUEENS,10,2025-10-01,200
+Pintura y yeso,C - Inmediatamente peligrosa,QUEENS,10,2025-10-01,57
+Pintura y yeso,B - Peligrosa,BROOKLYN,11,2025-11-01,1590
+Puertas y ventanas,B - Peligrosa,QUEENS,11,2025-11-01,453
+Pintura con plomo,C - Inmediatamente peligrosa,BRONX,11,2025-11-01,601
+Administrativa,A - No peligrosa,STATEN ISLAND,11,2025-11-01,6
+Otra,B - Peligrosa,BROOKLYN,6,2025-06-01,1636
+Calefacción,A - No peligrosa,BROOKLYN,6,2025-06-01,117
+Plagas,A - No peligrosa,BRONX,6,2025-06-01,10757
+Pintura y yeso,B - Peligrosa,STATEN ISLAND,6,2025-06-01,71
+Pintura con plomo,B - Peligrosa,MANHATTAN,12,2025-12-01,25
+Pintura con plomo,C - Inmediatamente peligrosa,QUEENS,12,2025-12-01,245
+Seguridad contra incendios,A - No peligrosa,QUEENS,12,2025-12-01,107
+Seguridad contra incendios,B - Peligrosa,STATEN ISLAND,12,2025-12-01,160
+Pintura y yeso,B - Peligrosa,BRONX,7,2025-07-01,1988
+Eléctrico,B - Peligrosa,MANHATTAN,7,2025-07-01,275
+Otra,A - No peligrosa,MANHATTAN,7,2025-07-01,174
+Calefacción,C - Inmediatamente peligrosa,BRONX,7,2025-07-01,186
+Seguridad contra incendios,C - Inmediatamente peligrosa,MANHATTAN,8,2025-08-01,373
+Seguridad contra incendios,A - No peligrosa,QUEENS,8,2025-08-01,156
+Plagas,B - Peligrosa,QUEENS,8,2025-08-01,121
+Pintura y yeso,B - Peligrosa,BRONX,9,2025-09-01,1781
+Plagas,B - Peligrosa,BROOKLYN,9,2025-09-01,169
+Otra,Otra,BRONX,9,2025-09-01,70
+Eléctrico,C - Inmediatamente peligrosa,QUEENS,8,2025-08-01,20
+Plomería y agua,B - Peligrosa,BRONX,3,2025-03-01,2752
+Puertas y ventanas,C - Inmediatamente peligrosa,BRONX,3,2025-03-01,2601
+Plomería y agua,B - Peligrosa,MANHATTAN,3,2025-03-01,847
+Plagas,C - Inmediatamente peligrosa,MANHATTAN,3,2025-03-01,726
+Otra,C - Inmediatamente peligrosa,BROOKLYN,3,2025-03-01,344
+Puertas y ventanas,A - No peligrosa,BROOKLYN,4,2025-04-01,150
+Puertas y ventanas,B - Peligrosa,MANHATTAN,4,2025-04-01,553
+Eléctrico,C - Inmediatamente peligrosa,QUEENS,5,2025-05-01,34
+Plagas,A - No peligrosa,BROOKLYN,4,2025-04-01,1
+Plagas,C - Inmediatamente peligrosa,BRONX,1,2025-01-01,2570
+Plomería y agua,B - Peligrosa,BRONX,1,2025-01-01,2555
+Pintura y yeso,A - No peligrosa,BROOKLYN,2,2025-02-01,1275
+Administrativa,Otra,BROOKLYN,2,2025-02-01,51
+Puertas y ventanas,C - Inmediatamente peligrosa,STATEN ISLAND,2,2025-02-01,84
+Administrativa,Otra,STATEN ISLAND,1,2025-01-01,28
+Pintura con plomo,B - Peligrosa,MANHATTAN,1,2025-01-01,27
+Pintura con plomo,B - Peligrosa,MANHATTAN,2,2025-02-01,6
+Seguridad contra incendios,B - Peligrosa,STATEN ISLAND,10,2025-10-01,119
+Pintura y yeso,B - Peligrosa,MANHATTAN,11,2025-11-01,980
+Administrativa,Otra,QUEENS,11,2025-11-01,17493
+Otra,C - Inmediatamente peligrosa,BROOKLYN,11,2025-11-01,353
+Moho,C - Inmediatamente peligrosa,BROOKLYN,11,2025-11-01,76
+Administrativa,A - No peligrosa,BROOKLYN,11,2025-11-01,176
+Otra,Otra,BRONX,10,2025-10-01,20
+Moho,A - No peligrosa,STATEN ISLAND,10,2025-10-01,27
+Pintura y yeso,A - No peligrosa,BRONX,6,2025-06-01,1661
+Puertas y ventanas,B - Peligrosa,QUEENS,6,2025-06-01,435
+Moho,A - No peligrosa,MANHATTAN,6,2025-06-01,268
+Plagas,A - No peligrosa,MANHATTAN,6,2025-06-01,8525
+Calefacción,B - Peligrosa,BROOKLYN,6,2025-06-01,44
+Pintura con plomo,B - Peligrosa,BROOKLYN,6,2025-06-01,97
+Eléctrico,A - No peligrosa,MANHATTAN,6,2025-06-01,46
+Moho,B - Peligrosa,STATEN ISLAND,6,2025-06-01,39
+Calefacción,C - Inmediatamente peligrosa,QUEENS,12,2025-12-01,593
+Plomería y agua,A - No peligrosa,BROOKLYN,12,2025-12-01,429
+Puertas y ventanas,B - Peligrosa,BRONX,12,2025-12-01,1491
+Otra,C - Inmediatamente peligrosa,QUEENS,12,2025-12-01,106
+Eléctrico,B - Peligrosa,MANHATTAN,12,2025-12-01,203
+Puertas y ventanas,B - Peligrosa,STATEN ISLAND,12,2025-12-01,65
+Seguridad contra incendios,C - Inmediatamente peligrosa,STATEN ISLAND,12,2025-12-01,31
+Pintura y yeso,A - No peligrosa,BRONX,7,2025-07-01,1896
+Plagas,B - Peligrosa,STATEN ISLAND,7,2025-07-01,60
+Puertas y ventanas,B - Peligrosa,MANHATTAN,8,2025-08-01,898
+Otra,A - No peligrosa,MANHATTAN,8,2025-08-01,325
+Pintura con plomo,C - Inmediatamente peligrosa,QUEENS,8,2025-08-01,141
+Calefacción,C - Inmediatamente peligrosa,BRONX,8,2025-08-01,214
+Seguridad contra incendios,B - Peligrosa,MANHATTAN,9,2025-09-01,1317
+Moho,B - Peligrosa,BRONX,9,2025-09-01,499
+Administrativa,Otra,BRONX,9,2025-09-01,25
+Otra,Otra,MANHATTAN,7,2025-07-01,26
+Calefacción,A - No peligrosa,STATEN ISLAND,8,2025-08-01,2
+Plagas,B - Peligrosa,BRONX,3,2025-03-01,101
+Moho,C - Inmediatamente peligrosa,BRONX,3,2025-03-01,140
+Eléctrico,A - No peligrosa,QUEENS,3,2025-03-01,29
+Puertas y ventanas,A - No peligrosa,MANHATTAN,3,2025-03-01,82
+Otra,C - Inmediatamente peligrosa,BRONX,4,2025-04-01,589
+Pintura y yeso,A - No peligrosa,QUEENS,4,2025-04-01,598
+Pintura y yeso,A - No peligrosa,QUEENS,5,2025-05-01,646
+Plagas,C - Inmediatamente peligrosa,MANHATTAN,5,2025-05-01,872
+Seguridad contra incendios,C - Inmediatamente peligrosa,QUEENS,5,2025-05-01,321
+Moho,A - No peligrosa,STATEN ISLAND,3,2025-03-01,26
+Otra,Otra,BRONX,5,2025-05-01,28
+Administrativa,B - Peligrosa,MANHATTAN,3,2025-03-01,10
+Eléctrico,C - Inmediatamente peligrosa,MANHATTAN,5,2025-05-01,32
+Eléctrico,C - Inmediatamente peligrosa,STATEN ISLAND,4,2025-04-01,2
+Puertas y ventanas,C - Inmediatamente peligrosa,QUEENS,1,2025-01-01,1070
+Calefacción,C - Inmediatamente peligrosa,BRONX,2,2025-02-01,1635
+Pintura y yeso,C - Inmediatamente peligrosa,STATEN ISLAND,2,2025-02-01,11
+Calefacción,A - No peligrosa,BRONX,2,2025-02-01,81
+Pintura con plomo,B - Peligrosa,QUEENS,1,2025-01-01,39
+Administrativa,A - No peligrosa,STATEN ISLAND,2,2025-02-01,6
+Plomería y agua,B - Peligrosa,BROOKLYN,10,2025-10-01,1917
+Otra,A - No peligrosa,BROOKLYN,10,2025-10-01,396
+Otra,B - Peligrosa,STATEN ISLAND,10,2025-10-01,161
+Puertas y ventanas,B - Peligrosa,BRONX,10,2025-10-01,2018
+Otra,C - Inmediatamente peligrosa,STATEN ISLAND,10,2025-10-01,30
+Puertas y ventanas,C - Inmediatamente peligrosa,BROOKLYN,11,2025-11-01,2151
+Seguridad contra incendios,B - Peligrosa,BROOKLYN,11,2025-11-01,2560
+Seguridad contra incendios,C - Inmediatamente peligrosa,BROOKLYN,11,2025-11-01,566
+Eléctrico,B - Peligrosa,BRONX,11,2025-11-01,521
+Pintura con plomo,C - Inmediatamente peligrosa,MANHATTAN,11,2025-11-01,234
+Plomería y agua,A - No peligrosa,STATEN ISLAND,10,2025-10-01,22
+Pintura con plomo,C - Inmediatamente peligrosa,STATEN ISLAND,11,2025-11-01,18
+Calefacción,A - No peligrosa,STATEN ISLAND,11,2025-11-01,1
+Pintura y yeso,A - No peligrosa,MANHATTAN,6,2025-06-01,868
+Seguridad contra incendios,A - No peligrosa,MANHATTAN,6,2025-06-01,126
+Otra,Otra,STATEN ISLAND,6,2025-06-01,1
+Eléctrico,A - No peligrosa,STATEN ISLAND,12,2025-12-01,55
+Administrativa,B - Peligrosa,BRONX,7,2025-07-01,29
+Otra,A - No peligrosa,QUEENS,7,2025-07-01,179
+Puertas y ventanas,C - Inmediatamente peligrosa,STATEN ISLAND,7,2025-07-01,104
+Eléctrico,A - No peligrosa,STATEN ISLAND,7,2025-07-01,36
+Otra,B - Peligrosa,STATEN ISLAND,8,2025-08-01,155
+Calefacción,C - Inmediatamente peligrosa,BROOKLYN,8,2025-08-01,196
+Otra,Otra,BROOKLYN,8,2025-08-01,9
+Moho,C - Inmediatamente peligrosa,BROOKLYN,8,2025-08-01,59
+Eléctrico,A - No peligrosa,QUEENS,8,2025-08-01,35
+Puertas y ventanas,C - Inmediatamente peligrosa,STATEN ISLAND,9,2025-09-01,87
+Calefacción,C - Inmediatamente peligrosa,QUEENS,9,2025-09-01,112
+Administrativa,A - No peligrosa,STATEN ISLAND,8,2025-08-01,12
+Seguridad contra incendios,A - No peligrosa,STATEN ISLAND,7,2025-07-01,31
+Puertas y ventanas,A - No peligrosa,BRONX,3,2025-03-01,200
+Puertas y ventanas,B - Peligrosa,BROOKLYN,4,2025-04-01,1127
+Seguridad contra incendios,A - No peligrosa,MANHATTAN,4,2025-04-01,81
+Seguridad contra incendios,A - No peligrosa,STATEN ISLAND,4,2025-04-01,11
+Plomería y agua,C - Inmediatamente peligrosa,MANHATTAN,5,2025-05-01,448
+Plomería y agua,C - Inmediatamente peligrosa,BROOKLYN,5,2025-05-01,748
+Pintura con plomo,C - Inmediatamente peligrosa,QUEENS,5,2025-05-01,229
+Pintura y yeso,C - Inmediatamente peligrosa,QUEENS,5,2025-05-01,62
+Pintura con plomo,B - Peligrosa,BROOKLYN,5,2025-05-01,90
+Otra,Otra,BRONX,3,2025-03-01,32
+Moho,A - No peligrosa,STATEN ISLAND,4,2025-04-01,23
+Pintura y yeso,C - Inmediatamente peligrosa,QUEENS,3,2025-03-01,53
+Seguridad contra incendios,A - No peligrosa,QUEENS,1,2025-01-01,232
+Otra,B - Peligrosa,BRONX,1,2025-01-01,1772
+Calefacción,C - Inmediatamente peligrosa,STATEN ISLAND,1,2025-01-01,100
+Administrativa,Otra,BROOKLYN,1,2025-01-01,71
+Otra,Otra,BROOKLYN,1,2025-01-01,112
+Eléctrico,B - Peligrosa,BRONX,2,2025-02-01,536
+Puertas y ventanas,B - Peligrosa,QUEENS,2,2025-02-01,425
+Otra,A - No peligrosa,STATEN ISLAND,1,2025-01-01,16
+Pintura con plomo,B - Peligrosa,QUEENS,2,2025-02-01,7
+Plomería y agua,B - Peligrosa,BRONX,10,2025-10-01,2640
+Otra,A - No peligrosa,QUEENS,10,2025-10-01,207
+Eléctrico,C - Inmediatamente peligrosa,QUEENS,10,2025-10-01,35
+Plagas,B - Peligrosa,QUEENS,11,2025-11-01,110
+Plomería y agua,B - Peligrosa,BRONX,11,2025-11-01,2205
+Pintura y yeso,A - No peligrosa,STATEN ISLAND,11,2025-11-01,74
+Pintura con plomo,C - Inmediatamente peligrosa,STATEN ISLAND,10,2025-10-01,14
+Seguridad contra incendios,B - Peligrosa,BRONX,6,2025-06-01,2170
+Eléctrico,B - Peligrosa,MANHATTAN,6,2025-06-01,277
+Calefacción,A - No peligrosa,BRONX,6,2025-06-01,73
+Plomería y agua,B - Peligrosa,BRONX,12,2025-12-01,1973
+Moho,A - No peligrosa,QUEENS,12,2025-12-01,147
+Pintura con plomo,B - Peligrosa,STATEN ISLAND,12,2025-12-01,10
+Plagas,A - No peligrosa,MANHATTAN,11,2025-11-01,1
+Moho,A - No peligrosa,BROOKLYN,7,2025-07-01,468
+Plomería y agua,A - No peligrosa,BROOKLYN,8,2025-08-01,441
+Pintura y yeso,C - Inmediatamente peligrosa,BROOKLYN,8,2025-08-01,152
+Eléctrico,C - Inmediatamente peligrosa,MANHATTAN,8,2025-08-01,43
+Puertas y ventanas,C - Inmediatamente peligrosa,MANHATTAN,9,2025-09-01,1084
+Eléctrico,B - Peligrosa,BRONX,9,2025-09-01,557
+Pintura con plomo,C - Inmediatamente peligrosa,MANHATTAN,9,2025-09-01,180
+Plagas,B - Peligrosa,STATEN ISLAND,9,2025-09-01,63
+Administrativa,B - Peligrosa,QUEENS,7,2025-07-01,16
+Pintura con plomo,B - Peligrosa,MANHATTAN,8,2025-08-01,18
+Moho,A - No peligrosa,STATEN ISLAND,8,2025-08-01,40
+Pintura y yeso,A - No peligrosa,BRONX,3,2025-03-01,1930
+Pintura y yeso,C - Inmediatamente peligrosa,BROOKLYN,3,2025-03-01,180
+Otra,A - No peligrosa,BRONX,3,2025-03-01,550
+Puertas y ventanas,A - No peligrosa,QUEENS,3,2025-03-01,74
+Seguridad contra incendios,A - No peligrosa,BROOKLYN,3,2025-03-01,215
+Moho,A - No peligrosa,QUEENS,4,2025-04-01,183
+Administrativa,Otra,QUEENS,4,2025-04-01,65
+Moho,C - Inmediatamente peligrosa,BRONX,4,2025-04-01,154
+Eléctrico,A - No peligrosa,BRONX,5,2025-05-01,100
+Seguridad contra incendios,A - No peligrosa,MANHATTAN,5,2025-05-01,72
+Plomería y agua,A - No peligrosa,BROOKLYN,5,2025-05-01,408
+Administrativa,Otra,QUEENS,5,2025-05-01,52
+Eléctrico,B - Peligrosa,STATEN ISLAND,3,2025-03-01,33
+Administrativa,B - Peligrosa,STATEN ISLAND,5,2025-05-01,1
+Puertas y ventanas,A - No peligrosa,QUEENS,1,2025-01-01,74
+Plomería y agua,C - Inmediatamente peligrosa,BRONX,1,2025-01-01,1892
+Plomería y agua,C - Inmediatamente peligrosa,QUEENS,1,2025-01-01,479
+Puertas y ventanas,A - No peligrosa,MANHATTAN,1,2025-01-01,38
+Eléctrico,A - No peligrosa,BROOKLYN,1,2025-01-01,56
+Pintura y yeso,B - Peligrosa,BRONX,2,2025-02-01,1796
+Plomería y agua,C - Inmediatamente peligrosa,BRONX,2,2025-02-01,1449
+Puertas y ventanas,B - Peligrosa,BROOKLYN,2,2025-02-01,878
+Puertas y ventanas,A - No peligrosa,MANHATTAN,2,2025-02-01,121
+Plomería y agua,C - Inmediatamente peligrosa,STATEN ISLAND,2,2025-02-01,76
+Plagas,B - Peligrosa,BRONX,2,2025-02-01,104
+Moho,A - No peligrosa,MANHATTAN,2,2025-02-01,158
+Administrativa,Otra,QUEENS,2,2025-02-01,53
+Seguridad contra incendios,C - Inmediatamente peligrosa,BRONX,10,2025-10-01,578
+Eléctrico,A - No peligrosa,QUEENS,10,2025-10-01,37
+Seguridad contra incendios,A - No peligrosa,BRONX,10,2025-10-01,358
+Pintura con plomo,B - Peligrosa,BROOKLYN,10,2025-10-01,84
+Puertas y ventanas,C - Inmediatamente peligrosa,STATEN ISLAND,10,2025-10-01,76
+Moho,C - Inmediatamente peligrosa,BRONX,10,2025-10-01,110
+Moho,B - Peligrosa,BRONX,11,2025-11-01,504
+Pintura con plomo,B - Peligrosa,MANHATTAN,11,2025-11-01,53
+Calefacción,B - Peligrosa,BRONX,6,2025-06-01,91
+Moho,A - No peligrosa,BRONX,6,2025-06-01,472
+Otra,A - No peligrosa,BRONX,6,2025-06-01,390
+Seguridad contra incendios,A - No peligrosa,BROOKLYN,6,2025-06-01,255
+Calefacción,C - Inmediatamente peligrosa,BROOKLYN,12,2025-12-01,1926
+Pintura y yeso,C - Inmediatamente peligrosa,MANHATTAN,7,2025-07-01,92
+Seguridad contra incendios,C - Inmediatamente peligrosa,BROOKLYN,7,2025-07-01,559
+Seguridad contra incendios,A - No peligrosa,BRONX,7,2025-07-01,274
+Puertas y ventanas,A - No peligrosa,MANHATTAN,8,2025-08-01,92
+Seguridad contra incendios,A - No peligrosa,STATEN ISLAND,8,2025-08-01,27
+Puertas y ventanas,B - Peligrosa,BROOKLYN,9,2025-09-01,1184
+Otra,A - No peligrosa,MANHATTAN,9,2025-09-01,270
+Seguridad contra incendios,A - No peligrosa,MANHATTAN,9,2025-09-01,164
+Seguridad contra incendios,C - Inmediatamente peligrosa,QUEENS,9,2025-09-01,206
+Plomería y agua,A - No peligrosa,BROOKLYN,9,2025-09-01,511
+Puertas y ventanas,A - No peligrosa,BRONX,9,2025-09-01,211
+Administrativa,A - No peligrosa,QUEENS,9,2025-09-01,158
+Administrativa,Otra,QUEENS,9,2025-09-01,47
+Moho,B - Peligrosa,STATEN ISLAND,3,2025-03-01,24
+Seguridad contra incendios,B - Peligrosa,MANHATTAN,5,2025-05-01,1079
+Plomería y agua,A - No peligrosa,BRONX,5,2025-05-01,459
+Plomería y agua,C - Inmediatamente peligrosa,STATEN ISLAND,5,2025-05-01,37
+Moho,B - Peligrosa,STATEN ISLAND,5,2025-05-01,29
+Moho,C - Inmediatamente peligrosa,QUEENS,4,2025-04-01,34
+Moho,A - No peligrosa,STATEN ISLAND,5,2025-05-01,29
+Puertas y ventanas,C - Inmediatamente peligrosa,BRONX,1,2025-01-01,3257
+Puertas y ventanas,C - Inmediatamente peligrosa,MANHATTAN,1,2025-01-01,1151
+Calefacción,C - Inmediatamente peligrosa,STATEN ISLAND,2,2025-02-01,29
+Pintura con plomo,C - Inmediatamente peligrosa,MANHATTAN,2,2025-02-01,283
+Seguridad contra incendios,A - No peligrosa,BROOKLYN,2,2025-02-01,194
+Otra,Otra,STATEN ISLAND,1,2025-01-01,4
+Pintura con plomo,B - Peligrosa,BRONX,10,2025-10-01,91
+Plomería y agua,C - Inmediatamente peligrosa,QUEENS,10,2025-10-01,311
+Puertas y ventanas,Otra,BROOKLYN,10,2025-10-01,2
+Moho,B - Peligrosa,MANHATTAN,11,2025-11-01,243
+Pintura y yeso,B - Peligrosa,QUEENS,11,2025-11-01,435
+Otra,C - Inmediatamente peligrosa,STATEN ISLAND,11,2025-11-01,18
+Seguridad contra incendios,A - No peligrosa,STATEN ISLAND,10,2025-10-01,5
+Eléctrico,A - No peligrosa,STATEN ISLAND,10,2025-10-01,20
+Puertas y ventanas,B - Peligrosa,BRONX,6,2025-06-01,1267
+Puertas y ventanas,C - Inmediatamente peligrosa,BRONX,6,2025-06-01,1776
+Administrativa,A - No peligrosa,BROOKLYN,6,2025-06-01,236
+Pintura con plomo,C - Inmediatamente peligrosa,MANHATTAN,6,2025-06-01,338
+Pintura con plomo,C - Inmediatamente peligrosa,QUEENS,6,2025-06-01,238
+Moho,C - Inmediatamente peligrosa,MANHATTAN,6,2025-06-01,64
+Plagas,B - Peligrosa,MANHATTAN,6,2025-06-01,47
+Plomería y agua,C - Inmediatamente peligrosa,BROOKLYN,12,2025-12-01,1630
+Puertas y ventanas,C - Inmediatamente peligrosa,QUEENS,7,2025-07-01,606
+Pintura y yeso,A - No peligrosa,MANHATTAN,7,2025-07-01,859
+Plagas,C - Inmediatamente peligrosa,MANHATTAN,8,2025-08-01,1342
+Plomería y agua,A - No peligrosa,QUEENS,8,2025-08-01,197
+Otra,B - Peligrosa,MANHATTAN,8,2025-08-01,1437
+Plagas,C - Inmediatamente peligrosa,MANHATTAN,9,2025-09-01,919
+Eléctrico,B - Peligrosa,BROOKLYN,9,2025-09-01,454
+Eléctrico,A - No peligrosa,QUEENS,9,2025-09-01,32
+Administrativa,Otra,BROOKLYN,9,2025-09-01,35
+Eléctrico,A - No peligrosa,BROOKLYN,7,2025-07-01,67
+Otra,Otra,BROOKLYN,7,2025-07-01,33
+Administrativa,Otra,STATEN ISLAND,9,2025-09-01,10
+Otra,Otra,QUEENS,9,2025-09-01,3
+Pintura con plomo,B - Peligrosa,STATEN ISLAND,9,2025-09-01,6
+Administrativa,B - Peligrosa,STATEN ISLAND,7,2025-07-01,4
+Pintura y yeso,A - No peligrosa,BROOKLYN,3,2025-03-01,1570
+Otra,C - Inmediatamente peligrosa,MANHATTAN,3,2025-03-01,198
+Pintura y yeso,B - Peligrosa,MANHATTAN,4,2025-04-01,900
+Plomería y agua,C - Inmediatamente peligrosa,BROOKLYN,4,2025-04-01,905
+Otra,B - Peligrosa,BRONX,4,2025-04-01,2047
+Seguridad contra incendios,C - Inmediatamente peligrosa,QUEENS,4,2025-04-01,337
+Pintura y yeso,A - No peligrosa,MANHATTAN,4,2025-04-01,818
+Plomería y agua,C - Inmediatamente peligrosa,BRONX,4,2025-04-01,992
+Pintura y yeso,B - Peligrosa,BRONX,5,2025-05-01,2021
+Moho,C - Inmediatamente peligrosa,STATEN ISLAND,5,2025-05-01,6
+Plagas,A - No peligrosa,BRONX,3,2025-03-01,11
+Puertas y ventanas,A - No peligrosa,STATEN ISLAND,5,2025-05-01,21
+Moho,B - Peligrosa,QUEENS,1,2025-01-01,164
+Plomería y agua,B - Peligrosa,QUEENS,1,2025-01-01,731
+Puertas y ventanas,C - Inmediatamente peligrosa,BROOKLYN,1,2025-01-01,2248
+Plomería y agua,A - No peligrosa,MANHATTAN,1,2025-01-01,82
+Otra,A - No peligrosa,BRONX,1,2025-01-01,478
+Seguridad contra incendios,A - No peligrosa,MANHATTAN,1,2025-01-01,42
+Pintura con plomo,B - Peligrosa,BRONX,1,2025-01-01,67
+Plomería y agua,A - No peligrosa,BRONX,2,2025-02-01,360
+Puertas y ventanas,B - Peligrosa,MANHATTAN,2,2025-02-01,356
+Pintura y yeso,B - Peligrosa,QUEENS,2,2025-02-01,466
+Administrativa,Otra,STATEN ISLAND,2,2025-02-01,14
+Eléctrico,B - Peligrosa,BRONX,10,2025-10-01,550
+Moho,C - Inmediatamente peligrosa,MANHATTAN,10,2025-10-01,37
+Administrativa,A - No peligrosa,QUEENS,11,2025-11-01,107
+Seguridad contra incendios,A - No peligrosa,BRONX,11,2025-11-01,222
+Calefacción,B - Peligrosa,BROOKLYN,11,2025-11-01,120
+Eléctrico,A - No peligrosa,MANHATTAN,11,2025-11-01,14
+Plagas,B - Peligrosa,MANHATTAN,11,2025-11-01,23
+Administrativa,Otra,MANHATTAN,10,2025-10-01,2
+Administrativa,B - Peligrosa,STATEN ISLAND,11,2025-11-01,2
+Plomería y agua,C - Inmediatamente peligrosa,STATEN ISLAND,6,2025-06-01,48
+Seguridad contra incendios,C - Inmediatamente peligrosa,STATEN ISLAND,6,2025-06-01,25
+Eléctrico,B - Peligrosa,STATEN ISLAND,6,2025-06-01,42
+Moho,C - Inmediatamente peligrosa,BRONX,6,2025-06-01,118
+Otra,A - No peligrosa,STATEN ISLAND,6,2025-06-01,31
+Plomería y agua,A - No peligrosa,BROOKLYN,7,2025-07-01,465
+Administrativa,A - No peligrosa,BRONX,8,2025-08-01,261
+Otra,C - Inmediatamente peligrosa,BRONX,8,2025-08-01,487
+Puertas y ventanas,B - Peligrosa,BRONX,9,2025-09-01,1526
+Plomería y agua,A - No peligrosa,BRONX,9,2025-09-01,479
+Otra,B - Peligrosa,BRONX,9,2025-09-01,1882
+Moho,B - Peligrosa,STATEN ISLAND,9,2025-09-01,23
+Administrativa,A - No peligrosa,STATEN ISLAND,7,2025-07-01,22
+Otra,A - No peligrosa,QUEENS,4,2025-04-01,233
+Plomería y agua,A - No peligrosa,MANHATTAN,4,2025-04-01,131
+Pintura con plomo,C - Inmediatamente peligrosa,BRONX,5,2025-05-01,895
+Plagas,B - Peligrosa,MANHATTAN,5,2025-05-01,38
+Pintura y yeso,C - Inmediatamente peligrosa,MANHATTAN,5,2025-05-01,100
+Eléctrico,A - No peligrosa,BROOKLYN,5,2025-05-01,90
+Seguridad contra incendios,C - Inmediatamente peligrosa,STATEN ISLAND,5,2025-05-01,15
+Administrativa,C - Inmediatamente peligrosa,MANHATTAN,3,2025-03-01,1
+Seguridad contra incendios,B - Peligrosa,MANHATTAN,1,2025-01-01,1043
+Plomería y agua,B - Peligrosa,BROOKLYN,1,2025-01-01,1833
+Seguridad contra incendios,B - Peligrosa,BROOKLYN,1,2025-01-01,2416
+Plagas,C - Inmediatamente peligrosa,MANHATTAN,1,2025-01-01,874
+Puertas y ventanas,B - Peligrosa,BRONX,1,2025-01-01,1499
+Otra,A - No peligrosa,BROOKLYN,2,2025-02-01,286
+Otra,C - Inmediatamente peligrosa,BRONX,2,2025-02-01,455
+Otra,B - Peligrosa,BRONX,2,2025-02-01,1814
+Eléctrico,C - Inmediatamente peligrosa,BROOKLYN,2,2025-02-01,116
+Eléctrico,C - Inmediatamente peligrosa,QUEENS,2,2025-02-01,23
+Otra,Otra,BROOKLYN,2,2025-02-01,65
+Seguridad contra incendios,A - No peligrosa,STATEN ISLAND,2,2025-02-01,6
+Plagas,A - No peligrosa,MANHATTAN,1,2025-01-01,1
+Calefacción,B - Peligrosa,BRONX,10,2025-10-01,143
+Puertas y ventanas,A - No peligrosa,MANHATTAN,10,2025-10-01,66
+Eléctrico,C - Inmediatamente peligrosa,BROOKLYN,11,2025-11-01,93
+Otra,A - No peligrosa,BRONX,11,2025-11-01,416
+Pintura y yeso,B - Peligrosa,STATEN ISLAND,11,2025-11-01,105
+Pintura con plomo,B - Peligrosa,BROOKLYN,11,2025-11-01,117
+Pintura y yeso,C - Inmediatamente peligrosa,BROOKLYN,11,2025-11-01,170
+Otra,Otra,MANHATTAN,11,2025-11-01,32
+Pintura con plomo,C - Inmediatamente peligrosa,BRONX,6,2025-06-01,721
+Otra,A - No peligrosa,MANHATTAN,6,2025-06-01,199
+Plomería y agua,A - No peligrosa,STATEN ISLAND,6,2025-06-01,32
+Moho,C - Inmediatamente peligrosa,QUEENS,6,2025-06-01,23
+Pintura con plomo,B - Peligrosa,STATEN ISLAND,6,2025-06-01,2
+Otra,C - Inmediatamente peligrosa,BROOKLYN,12,2025-12-01,416
+Plagas,B - Peligrosa,QUEENS,12,2025-12-01,92
+Puertas y ventanas,B - Peligrosa,BRONX,7,2025-07-01,1856
+Seguridad contra incendios,A - No peligrosa,BROOKLYN,7,2025-07-01,288
+Plagas,B - Peligrosa,BRONX,7,2025-07-01,174
+Moho,B - Peligrosa,QUEENS,8,2025-08-01,154
+Plagas,B - Peligrosa,STATEN ISLAND,8,2025-08-01,54
+Otra,Otra,MANHATTAN,8,2025-08-01,28
+Otra,B - Peligrosa,BROOKLYN,9,2025-09-01,1881
+Pintura y yeso,A - No peligrosa,MANHATTAN,9,2025-09-01,886
+Calefacción,B - Peligrosa,BRONX,9,2025-09-01,78
+Pintura y yeso,C - Inmediatamente peligrosa,STATEN ISLAND,9,2025-09-01,29
+Moho,C - Inmediatamente peligrosa,STATEN ISLAND,8,2025-08-01,12
+Calefacción,C - Inmediatamente peligrosa,STATEN ISLAND,9,2025-09-01,5
+Administrativa,Otra,QUEENS,7,2025-07-01,43
+Administrativa,B - Peligrosa,STATEN ISLAND,8,2025-08-01,5
+Administrativa,C - Inmediatamente peligrosa,MANHATTAN,9,2025-09-01,1
+Plomería y agua,B - Peligrosa,STATEN ISLAND,3,2025-03-01,88
+Otra,Otra,BROOKLYN,3,2025-03-01,47
+Calefacción,A - No peligrosa,BRONX,4,2025-04-01,106
+Otra,A - No peligrosa,BROOKLYN,4,2025-04-01,357
+Puertas y ventanas,C - Inmediatamente peligrosa,BRONX,4,2025-04-01,2410
+Plomería y agua,C - Inmediatamente peligrosa,STATEN ISLAND,4,2025-04-01,45
+Pintura y yeso,A - No peligrosa,MANHATTAN,5,2025-05-01,829
+Otra,B - Peligrosa,BROOKLYN,5,2025-05-01,1835
+Moho,C - Inmediatamente peligrosa,MANHATTAN,5,2025-05-01,40
+Otra,Otra,MANHATTAN,3,2025-03-01,27
+Otra,A - No peligrosa,QUEENS,1,2025-01-01,240
+Plomería y agua,B - Peligrosa,MANHATTAN,1,2025-01-01,820
+Eléctrico,B - Peligrosa,MANHATTAN,1,2025-01-01,142
+Eléctrico,A - No peligrosa,QUEENS,1,2025-01-01,22
+Otra,A - No peligrosa,MANHATTAN,1,2025-01-01,99
+Plomería y agua,C - Inmediatamente peligrosa,BROOKLYN,2,2025-02-01,1273
+Moho,A - No peligrosa,BROOKLYN,2,2025-02-01,402
+Otra,A - No peligrosa,MANHATTAN,2,2025-02-01,121
+Pintura con plomo,C - Inmediatamente peligrosa,QUEENS,10,2025-10-01,177
+Eléctrico,B - Peligrosa,MANHATTAN,11,2025-11-01,199
+Plomería y agua,A - No peligrosa,BRONX,11,2025-11-01,396
+Plomería y agua,C - Inmediatamente peligrosa,MANHATTAN,11,2025-11-01,941
+Seguridad contra incendios,C - Inmediatamente peligrosa,QUEENS,11,2025-11-01,290
+Pintura con plomo,C - Inmediatamente peligrosa,QUEENS,11,2025-11-01,201
+Pintura con plomo,B - Peligrosa,QUEENS,10,2025-10-01,13
+Calefacción,A - No peligrosa,STATEN ISLAND,10,2025-10-01,2
+Otra,Otra,BROOKLYN,11,2025-11-01,17
+Puertas y ventanas,A - No peligrosa,STATEN ISLAND,10,2025-10-01,15
+Eléctrico,C - Inmediatamente peligrosa,STATEN ISLAND,10,2025-10-01,5
+Otra,A - No peligrosa,BROOKLYN,6,2025-06-01,386
+Eléctrico,B - Peligrosa,QUEENS,6,2025-06-01,141
+Eléctrico,C - Inmediatamente peligrosa,QUEENS,6,2025-06-01,33
+Plagas,B - Peligrosa,STATEN ISLAND,12,2025-12-01,55
+Plomería y agua,C - Inmediatamente peligrosa,BROOKLYN,7,2025-07-01,695
+Plagas,B - Peligrosa,BROOKLYN,7,2025-07-01,175
+Seguridad contra incendios,B - Peligrosa,STATEN ISLAND,7,2025-07-01,155
+Plomería y agua,A - No peligrosa,QUEENS,7,2025-07-01,158
+Moho,C - Inmediatamente peligrosa,BRONX,7,2025-07-01,123
+Eléctrico,A - No peligrosa,BROOKLYN,8,2025-08-01,58
+Plomería y agua,B - Peligrosa,BROOKLYN,8,2025-08-01,1688
+Moho,A - No peligrosa,MANHATTAN,9,2025-09-01,291
+Calefacción,C - Inmediatamente peligrosa,BROOKLYN,9,2025-09-01,191
+Moho,B - Peligrosa,MANHATTAN,9,2025-09-01,299
+Pintura y yeso,B - Peligrosa,STATEN ISLAND,9,2025-09-01,97
+Administrativa,C - Inmediatamente peligrosa,BROOKLYN,7,2025-07-01,1
+Otra,B - Peligrosa,STATEN ISLAND,3,2025-03-01,103
+Pintura con plomo,B - Peligrosa,QUEENS,3,2025-03-01,37
+Calefacción,C - Inmediatamente peligrosa,MANHATTAN,5,2025-05-01,184
+Plomería y agua,B - Peligrosa,BROOKLYN,5,2025-05-01,1735
+Plomería y agua,C - Inmediatamente peligrosa,BRONX,5,2025-05-01,827
+Seguridad contra incendios,C - Inmediatamente peligrosa,BROOKLYN,5,2025-05-01,582
+Plagas,B - Peligrosa,BRONX,5,2025-05-01,146
+Otra,A - No peligrosa,MANHATTAN,5,2025-05-01,169
+Administrativa,A - No peligrosa,MANHATTAN,5,2025-05-01,68
+Otra,C - Inmediatamente peligrosa,STATEN ISLAND,4,2025-04-01,14
+Calefacción,A - No peligrosa,MANHATTAN,5,2025-05-01,38
+Administrativa,B - Peligrosa,BRONX,5,2025-05-01,22
+Plomería y agua,A - No peligrosa,BROOKLYN,1,2025-01-01,394
+Calefacción,C - Inmediatamente peligrosa,BROOKLYN,2,2025-02-01,1211
+Plomería y agua,B - Peligrosa,BRONX,2,2025-02-01,2309
+Moho,A - No peligrosa,STATEN ISLAND,2,2025-02-01,22
+Pintura y yeso,C - Inmediatamente peligrosa,BRONX,10,2025-10-01,189
+Administrativa,Otra,STATEN ISLAND,10,2025-10-01,13
+Calefacción,A - No peligrosa,BROOKLYN,11,2025-11-01,104
+Eléctrico,A - No peligrosa,MANHATTAN,10,2025-10-01,23
+Puertas y ventanas,A - No peligrosa,STATEN ISLAND,11,2025-11-01,33
+Otra,Otra,STATEN ISLAND,11,2025-11-01,1
+Seguridad contra incendios,B - Peligrosa,BROOKLYN,12,2025-12-01,2531
+Plomería y agua,B - Peligrosa,STATEN ISLAND,12,2025-12-01,166
+Otra,C - Inmediatamente peligrosa,BRONX,12,2025-12-01,465
+Moho,B - Peligrosa,BRONX,7,2025-07-01,683
+Moho,A - No peligrosa,BRONX,7,2025-07-01,640
+Administrativa,A - No peligrosa,BRONX,7,2025-07-01,159
+Pintura y yeso,C - Inmediatamente peligrosa,QUEENS,7,2025-07-01,64
+Calefacción,B - Peligrosa,BRONX,7,2025-07-01,85
+Administrativa,A - No peligrosa,QUEENS,7,2025-07-01,118
+Seguridad contra incendios,B - Peligrosa,QUEENS,8,2025-08-01,765
+Plomería y agua,C - Inmediatamente peligrosa,QUEENS,8,2025-08-01,205
+Eléctrico,B - Peligrosa,QUEENS,8,2025-08-01,130
+Eléctrico,B - Peligrosa,MANHATTAN,9,2025-09-01,293
+Plagas,C - Inmediatamente peligrosa,BROOKLYN,9,2025-09-01,1441
+Calefacción,B - Peligrosa,BROOKLYN,7,2025-07-01,53
+Calefacción,B - Peligrosa,QUEENS,7,2025-07-01,14
+Eléctrico,C - Inmediatamente peligrosa,STATEN ISLAND,8,2025-08-01,3
+Puertas y ventanas,C - Inmediatamente peligrosa,QUEENS,3,2025-03-01,945
+Plomería y agua,A - No peligrosa,MANHATTAN,3,2025-03-01,142
+Plagas,B - Peligrosa,BROOKLYN,3,2025-03-01,146
+Plomería y agua,C - Inmediatamente peligrosa,MANHATTAN,4,2025-04-01,568
+Administrativa,A - No peligrosa,QUEENS,4,2025-04-01,130
+Pintura y yeso,C - Inmediatamente peligrosa,BRONX,4,2025-04-01,272
+Eléctrico,B - Peligrosa,MANHATTAN,4,2025-04-01,244
+Pintura y yeso,C - Inmediatamente peligrosa,BRONX,5,2025-05-01,275
+Pintura y yeso,C - Inmediatamente peligrosa,BROOKLYN,5,2025-05-01,176
+Administrativa,B - Peligrosa,BROOKLYN,3,2025-03-01,23
+Administrativa,A - No peligrosa,STATEN ISLAND,3,2025-03-01,10
+Administrativa,B - Peligrosa,BROOKLYN,4,2025-04-01,18
+Plagas,A - No peligrosa,BRONX,4,2025-04-01,5
+Calefacción,B - Peligrosa,STATEN ISLAND,3,2025-03-01,9
+Pintura y yeso,B - Peligrosa,BROOKLYN,1,2025-01-01,1620
+Moho,C - Inmediatamente peligrosa,MANHATTAN,2,2025-02-01,47
+Administrativa,B - Peligrosa,MANHATTAN,2,2025-02-01,10
+Administrativa,B - Peligrosa,QUEENS,1,2025-01-01,5
+Pintura y yeso,A - No peligrosa,BROOKLYN,10,2025-10-01,1675
+Administrativa,A - No peligrosa,STATEN ISLAND,10,2025-10-01,9
+Administrativa,A - No peligrosa,BROOKLYN,10,2025-10-01,246
+Calefacción,C - Inmediatamente peligrosa,MANHATTAN,10,2025-10-01,371
+Plagas,C - Inmediatamente peligrosa,MANHATTAN,10,2025-10-01,910
+Puertas y ventanas,B - Peligrosa,MANHATTAN,10,2025-10-01,608
+Pintura con plomo,C - Inmediatamente peligrosa,BROOKLYN,10,2025-10-01,665
+Plagas,B - Peligrosa,BROOKLYN,10,2025-10-01,173
+Moho,A - No peligrosa,MANHATTAN,11,2025-11-01,216
+Plomería y agua,C - Inmediatamente peligrosa,QUEENS,11,2025-11-01,484
+Calefacción,B - Peligrosa,QUEENS,11,2025-11-01,50
+Pintura y yeso,C - Inmediatamente peligrosa,QUEENS,11,2025-11-01,48
+Plomería y agua,C - Inmediatamente peligrosa,STATEN ISLAND,11,2025-11-01,49
+Administrativa,B - Peligrosa,BROOKLYN,11,2025-11-01,16
+Pintura y yeso,A - No peligrosa,QUEENS,6,2025-06-01,624
+Otra,C - Inmediatamente peligrosa,MANHATTAN,6,2025-06-01,203
+Plagas,C - Inmediatamente peligrosa,STATEN ISLAND,6,2025-06-01,61
+Moho,B - Peligrosa,BROOKLYN,6,2025-06-01,368
+Administrativa,A - No peligrosa,QUEENS,6,2025-06-01,146
+Administrativa,A - No peligrosa,BRONX,12,2025-12-01,181
+Plomería y agua,C - Inmediatamente peligrosa,QUEENS,12,2025-12-01,483
+Administrativa,B - Peligrosa,MANHATTAN,11,2025-11-01,6
+Otra,B - Peligrosa,MANHATTAN,7,2025-07-01,807
+Puertas y ventanas,B - Peligrosa,MANHATTAN,7,2025-07-01,447
+Puertas y ventanas,C - Inmediatamente peligrosa,BRONX,8,2025-08-01,2447
+Moho,B - Peligrosa,BROOKLYN,8,2025-08-01,478
+Eléctrico,A - No peligrosa,MANHATTAN,8,2025-08-01,59
+Puertas y ventanas,A - No peligrosa,MANHATTAN,9,2025-09-01,78
+Puertas y ventanas,C - Inmediatamente peligrosa,QUEENS,9,2025-09-01,832
+Administrativa,C - Inmediatamente peligrosa,BROOKLYN,8,2025-08-01,2
+Otra,Otra,STATEN ISLAND,7,2025-07-01,1
+Otra,C - Inmediatamente peligrosa,STATEN ISLAND,3,2025-03-01,15
+Pintura y yeso,C - Inmediatamente peligrosa,MANHATTAN,4,2025-04-01,79
+Plomería y agua,C - Inmediatamente peligrosa,QUEENS,5,2025-05-01,270
+Administrativa,Otra,MANHATTAN,5,2025-05-01,3
+Administrativa,B - Peligrosa,MANHATTAN,5,2025-05-01,4
+Pintura con plomo,B - Peligrosa,MANHATTAN,3,2025-03-01,6
+Pintura con plomo,C - Inmediatamente peligrosa,STATEN ISLAND,5,2025-05-01,5
+Moho,C - Inmediatamente peligrosa,STATEN ISLAND,4,2025-04-01,3
+Pintura y yeso,A - No peligrosa,BROOKLYN,1,2025-01-01,1417
+Puertas y ventanas,B - Peligrosa,BROOKLYN,1,2025-01-01,1126
+Administrativa,A - No peligrosa,MANHATTAN,1,2025-01-01,55
+Pintura y yeso,B - Peligrosa,MANHATTAN,2,2025-02-01,618
+Otra,A - No peligrosa,QUEENS,2,2025-02-01,156
+Administrativa,A - No peligrosa,MANHATTAN,2,2025-02-01,63
+Plomería y agua,A - No peligrosa,MANHATTAN,2,2025-02-01,121
+Calefacción,A - No peligrosa,QUEENS,1,2025-01-01,20
+Administrativa,Otra,MANHATTAN,1,2025-01-01,4
+Eléctrico,A - No peligrosa,STATEN ISLAND,2,2025-02-01,1
+Puertas y ventanas,B - Peligrosa,BROOKLYN,10,2025-10-01,1157
+Plomería y agua,C - Inmediatamente peligrosa,MANHATTAN,10,2025-10-01,799
+Plagas,C - Inmediatamente peligrosa,BROOKLYN,10,2025-10-01,1713
+Otra,Otra,BROOKLYN,10,2025-10-01,22
+Administrativa,B - Peligrosa,QUEENS,10,2025-10-01,22
+Plomería y agua,C - Inmediatamente peligrosa,STATEN ISLAND,10,2025-10-01,55
+Moho,C - Inmediatamente peligrosa,BRONX,11,2025-11-01,91
+Moho,B - Peligrosa,QUEENS,6,2025-06-01,183
+Administrativa,C - Inmediatamente peligrosa,BROOKLYN,6,2025-06-01,1
+Moho,C - Inmediatamente peligrosa,BROOKLYN,12,2025-12-01,67
+Pintura y yeso,A - No peligrosa,BROOKLYN,12,2025-12-01,1558
+Seguridad contra incendios,C - Inmediatamente peligrosa,MANHATTAN,12,2025-12-01,271
+Eléctrico,B - Peligrosa,QUEENS,12,2025-12-01,131
+Pintura y yeso,C - Inmediatamente peligrosa,STATEN ISLAND,12,2025-12-01,25
+Plagas,A - No peligrosa,BRONX,12,2025-12-01,1
+Otra,C - Inmediatamente peligrosa,MANHATTAN,7,2025-07-01,192
+Calefacción,B - Peligrosa,MANHATTAN,7,2025-07-01,46
+Administrativa,B - Peligrosa,BROOKLYN,7,2025-07-01,17
+Administrativa,B - Peligrosa,MANHATTAN,7,2025-07-01,4
+Plagas,C - Inmediatamente peligrosa,BRONX,8,2025-08-01,2313
+Seguridad contra incendios,B - Peligrosa,BROOKLYN,8,2025-08-01,1912
+Otra,C - Inmediatamente peligrosa,STATEN ISLAND,8,2025-08-01,17
+Plagas,C - Inmediatamente peligrosa,QUEENS,9,2025-09-01,456
+Calefacción,C - Inmediatamente peligrosa,BRONX,9,2025-09-01,236
+Pintura y yeso,B - Peligrosa,BROOKLYN,9,2025-09-01,1573
+Plomería y agua,A - No peligrosa,QUEENS,9,2025-09-01,241
+Seguridad contra incendios,A - No peligrosa,QUEENS,9,2025-09-01,189
+Calefacción,B - Peligrosa,STATEN ISLAND,8,2025-08-01,6
+Plagas,A - No peligrosa,BRONX,8,2025-08-01,3
+Pintura con plomo,C - Inmediatamente peligrosa,MANHATTAN,3,2025-03-01,352
+Seguridad contra incendios,C - Inmediatamente peligrosa,BRONX,3,2025-03-01,664
+Seguridad contra incendios,C - Inmediatamente peligrosa,BROOKLYN,3,2025-03-01,623
+Eléctrico,B - Peligrosa,MANHATTAN,3,2025-03-01,146
+Eléctrico,B - Peligrosa,BRONX,4,2025-04-01,549
+Puertas y ventanas,B - Peligrosa,QUEENS,4,2025-04-01,458
+Administrativa,A - No peligrosa,BROOKLYN,4,2025-04-01,222
+Calefacción,B - Peligrosa,MANHATTAN,4,2025-04-01,50
+Puertas y ventanas,A - No peligrosa,MANHATTAN,4,2025-04-01,71
+Otra,B - Peligrosa,QUEENS,5,2025-05-01,512
+Eléctrico,B - Peligrosa,MANHATTAN,5,2025-05-01,277
+Plagas,C - Inmediatamente peligrosa,BRONX,5,2025-05-01,2091
+Puertas y ventanas,A - No peligrosa,BRONX,5,2025-05-01,217
+Calefacción,A - No peligrosa,BROOKLYN,5,2025-05-01,101
+Eléctrico,B - Peligrosa,STATEN ISLAND,5,2025-05-01,37
+Seguridad contra incendios,B - Peligrosa,STATEN ISLAND,5,2025-05-01,93
+Pintura con plomo,B - Peligrosa,BRONX,5,2025-05-01,120
+Administrativa,A - No peligrosa,BROOKLYN,3,2025-03-01,218
+Otra,A - No peligrosa,STATEN ISLAND,3,2025-03-01,13
+Otra,C - Inmediatamente peligrosa,STATEN ISLAND,1,2025-01-01,38
+Pintura con plomo,C - Inmediatamente peligrosa,QUEENS,1,2025-01-01,233
+Pintura con plomo,C - Inmediatamente peligrosa,MANHATTAN,1,2025-01-01,300
+Administrativa,B - Peligrosa,BROOKLYN,1,2025-01-01,12
+Moho,B - Peligrosa,BRONX,1,2025-01-01,764
+Moho,B - Peligrosa,STATEN ISLAND,1,2025-01-01,41
+Plagas,C - Inmediatamente peligrosa,BRONX,2,2025-02-01,2227
+Plomería y agua,B - Peligrosa,BROOKLYN,2,2025-02-01,1441
+Plomería y agua,B - Peligrosa,STATEN ISLAND,2,2025-02-01,89
+Moho,B - Peligrosa,MANHATTAN,2,2025-02-01,174
+Otra,C - Inmediatamente peligrosa,MANHATTAN,2,2025-02-01,226
+Calefacción,A - No peligrosa,STATEN ISLAND,2,2025-02-01,6
+Administrativa,Otra,MANHATTAN,2,2025-02-01,1
+Calefacción,A - No peligrosa,BROOKLYN,10,2025-10-01,148
+Otra,A - No peligrosa,MANHATTAN,11,2025-11-01,205
+Plomería y agua,C - Inmediatamente peligrosa,BRONX,11,2025-11-01,1295
+Eléctrico,B - Peligrosa,STATEN ISLAND,11,2025-11-01,33
+Administrativa,Otra,STATEN ISLAND,11,2025-11-01,2482
+Eléctrico,A - No peligrosa,QUEENS,6,2025-06-01,17
+Pintura con plomo,B - Peligrosa,BRONX,6,2025-06-01,110
+Pintura con plomo,C - Inmediatamente peligrosa,BROOKLYN,6,2025-06-01,602
+Administrativa,Otra,BRONX,6,2025-06-01,38
+Pintura y yeso,A - No peligrosa,BRONX,12,2025-12-01,1436
+Moho,B - Peligrosa,MANHATTAN,12,2025-12-01,181
+Calefacción,A - No peligrosa,BROOKLYN,12,2025-12-01,125
+Seguridad contra incendios,C - Inmediatamente peligrosa,MANHATTAN,7,2025-07-01,285
+Otra,A - No peligrosa,QUEENS,8,2025-08-01,217
+Seguridad contra incendios,C - Inmediatamente peligrosa,QUEENS,8,2025-08-01,243
+Pintura con plomo,C - Inmediatamente peligrosa,BROOKLYN,8,2025-08-01,498
+Administrativa,B - Peligrosa,BROOKLYN,8,2025-08-01,24
+Moho,B - Peligrosa,STATEN ISLAND,8,2025-08-01,45
+Eléctrico,C - Inmediatamente peligrosa,MANHATTAN,9,2025-09-01,42
+Administrativa,A - No peligrosa,BRONX,9,2025-09-01,181
+Puertas y ventanas,B - Peligrosa,BRONX,3,2025-03-01,1627
+Plagas,B - Peligrosa,QUEENS,3,2025-03-01,134
+Eléctrico,B - Peligrosa,QUEENS,3,2025-03-01,137
+Eléctrico,C - Inmediatamente peligrosa,QUEENS,3,2025-03-01,49
+Plomería y agua,B - Peligrosa,MANHATTAN,4,2025-04-01,1015
+Otra,A - No peligrosa,BRONX,4,2025-04-01,526
+Pintura con plomo,C - Inmediatamente peligrosa,BRONX,4,2025-04-01,851
+Puertas y ventanas,B - Peligrosa,BRONX,5,2025-05-01,1580
+Pintura y yeso,B - Peligrosa,MANHATTAN,5,2025-05-01,1022
+Pintura y yeso,A - No peligrosa,BRONX,5,2025-05-01,1980
+Plomería y agua,A - No peligrosa,QUEENS,5,2025-05-01,252
+Pintura y yeso,A - No peligrosa,STATEN ISLAND,5,2025-05-01,67
+Plagas,B - Peligrosa,MANHATTAN,3,2025-03-01,14
+Plomería y agua,A - No peligrosa,STATEN ISLAND,4,2025-04-01,9
+Moho,B - Peligrosa,BROOKLYN,1,2025-01-01,458
+Seguridad contra incendios,B - Peligrosa,BROOKLYN,2,2025-02-01,1957
+Moho,A - No peligrosa,BRONX,2,2025-02-01,511
+Pintura y yeso,C - Inmediatamente peligrosa,QUEENS,2,2025-02-01,46
+Pintura y yeso,A - No peligrosa,STATEN ISLAND,2,2025-02-01,66
+Plomería y agua,A - No peligrosa,STATEN ISLAND,2,2025-02-01,14
+Moho,C - Inmediatamente peligrosa,STATEN ISLAND,2,2025-02-01,14
+Puertas y ventanas,C - Inmediatamente peligrosa,QUEENS,10,2025-10-01,1215
+Moho,B - Peligrosa,BRONX,10,2025-10-01,582
+Pintura y yeso,A - No peligrosa,BROOKLYN,11,2025-11-01,1528
+Moho,B - Peligrosa,BROOKLYN,11,2025-11-01,452
+Pintura y yeso,A - No peligrosa,QUEENS,11,2025-11-01,591
+Plomería y agua,B - Peligrosa,STATEN ISLAND,11,2025-11-01,147
+Administrativa,B - Peligrosa,MANHATTAN,10,2025-10-01,2
+Pintura y yeso,B - Peligrosa,BRONX,6,2025-06-01,1554
+Moho,A - No peligrosa,STATEN ISLAND,6,2025-06-01,24
+Puertas y ventanas,C - Inmediatamente peligrosa,MANHATTAN,6,2025-06-01,1260
+Calefacción,A - No peligrosa,MANHATTAN,6,2025-06-01,41
+Otra,Otra,BROOKLYN,6,2025-06-01,12
+Moho,C - Inmediatamente peligrosa,BRONX,12,2025-12-01,103
+Plagas,B - Peligrosa,MANHATTAN,12,2025-12-01,14
+Moho,B - Peligrosa,QUEENS,12,2025-12-01,131
+Moho,A - No peligrosa,STATEN ISLAND,12,2025-12-01,21
+Administrativa,B - Peligrosa,BROOKLYN,12,2025-12-01,20
+Pintura con plomo,C - Inmediatamente peligrosa,MANHATTAN,7,2025-07-01,300
+Plagas,C - Inmediatamente peligrosa,STATEN ISLAND,7,2025-07-01,85
+Plomería y agua,C - Inmediatamente peligrosa,BRONX,8,2025-08-01,603
+Seguridad contra incendios,B - Peligrosa,BRONX,9,2025-09-01,2221
+Otra,B - Peligrosa,QUEENS,9,2025-09-01,570
+Otra,C - Inmediatamente peligrosa,BROOKLYN,9,2025-09-01,320
+Pintura con plomo,C - Inmediatamente peligrosa,BRONX,9,2025-09-01,543
+Seguridad contra incendios,C - Inmediatamente peligrosa,BROOKLYN,9,2025-09-01,508
+Puertas y ventanas,B - Peligrosa,STATEN ISLAND,9,2025-09-01,48
+Moho,C - Inmediatamente peligrosa,QUEENS,8,2025-08-01,24
+Pintura con plomo,C - Inmediatamente peligrosa,STATEN ISLAND,7,2025-07-01,7
+Otra,B - Peligrosa,MANHATTAN,3,2025-03-01,691
+Eléctrico,B - Peligrosa,BROOKLYN,3,2025-03-01,461
+Seguridad contra incendios,B - Peligrosa,QUEENS,4,2025-04-01,829
+Puertas y ventanas,C - Inmediatamente peligrosa,BROOKLYN,4,2025-04-01,1900
+Seguridad contra incendios,B - Peligrosa,STATEN ISLAND,4,2025-04-01,98
+Plomería y agua,A - No peligrosa,QUEENS,4,2025-04-01,201
+Plagas,B - Peligrosa,MANHATTAN,4,2025-04-01,21
+Pintura con plomo,C - Inmediatamente peligrosa,MANHATTAN,5,2025-05-01,339
+Eléctrico,B - Peligrosa,QUEENS,5,2025-05-01,129
+Plagas,B - Peligrosa,QUEENS,5,2025-05-01,116
+Moho,C - Inmediatamente peligrosa,MANHATTAN,4,2025-04-01,40
+Calefacción,A - No peligrosa,STATEN ISLAND,3,2025-03-01,2
+Administrativa,Otra,QUEENS,1,2025-01-01,82
+Seguridad contra incendios,B - Peligrosa,QUEENS,2,2025-02-01,617
+Otra,B - Peligrosa,STATEN ISLAND,2,2025-02-01,84
+Administrativa,B - Peligrosa,BRONX,2,2025-02-01,17
+Pintura y yeso,C - Inmediatamente peligrosa,MANHATTAN,10,2025-10-01,93
+Administrativa,Otra,BROOKLYN,10,2025-10-01,64
+Moho,C - Inmediatamente peligrosa,STATEN ISLAND,10,2025-10-01,10
+Plomería y agua,B - Peligrosa,BROOKLYN,11,2025-11-01,1923
+Moho,A - No peligrosa,BROOKLYN,11,2025-11-01,488
+Calefacción,B - Peligrosa,BRONX,11,2025-11-01,137
+Eléctrico,B - Peligrosa,QUEENS,11,2025-11-01,150
+Pintura y yeso,C - Inmediatamente peligrosa,STATEN ISLAND,10,2025-10-01,20
+Puertas y ventanas,C - Inmediatamente peligrosa,QUEENS,6,2025-06-01,872
+Plomería y agua,A - No peligrosa,BROOKLYN,6,2025-06-01,416
+Calefacción,C - Inmediatamente peligrosa,BROOKLYN,6,2025-06-01,176
+Seguridad contra incendios,C - Inmediatamente peligrosa,MANHATTAN,6,2025-06-01,433
+Otra,B - Peligrosa,BROOKLYN,12,2025-12-01,1701
+Plomería y agua,A - No peligrosa,BRONX,12,2025-12-01,343
+Moho,B - Peligrosa,BROOKLYN,12,2025-12-01,450
+Eléctrico,A - No peligrosa,QUEENS,12,2025-12-01,30
+Calefacción,C - Inmediatamente peligrosa,STATEN ISLAND,12,2025-12-01,62
+Otra,A - No peligrosa,QUEENS,12,2025-12-01,135
+Administrativa,Otra,BRONX,12,2025-12-01,47
+Administrativa,A - No peligrosa,BROOKLYN,7,2025-07-01,278
+Administrativa,Otra,BRONX,7,2025-07-01,43
+Puertas y ventanas,C - Inmediatamente peligrosa,BROOKLYN,8,2025-08-01,1527
+Puertas y ventanas,A - No peligrosa,QUEENS,8,2025-08-01,93
+Calefacción,B - Peligrosa,BROOKLYN,8,2025-08-01,50
+Otra,B - Peligrosa,MANHATTAN,9,2025-09-01,1127
+Plomería y agua,A - No peligrosa,MANHATTAN,9,2025-09-01,224
+Moho,A - No peligrosa,QUEENS,9,2025-09-01,154
+Pintura con plomo,C - Inmediatamente peligrosa,BROOKLYN,9,2025-09-01,494
+Moho,B - Peligrosa,QUEENS,9,2025-09-01,134
+Otra,B - Peligrosa,BRONX,3,2025-03-01,2194
+Plomería y agua,A - No peligrosa,STATEN ISLAND,3,2025-03-01,18
+Plomería y agua,B - Peligrosa,STATEN ISLAND,4,2025-04-01,108
+Eléctrico,B - Peligrosa,BROOKLYN,4,2025-04-01,487
+Puertas y ventanas,C - Inmediatamente peligrosa,BROOKLYN,5,2025-05-01,1966
+Moho,A - No peligrosa,MANHATTAN,5,2025-05-01,230
+Calefacción,A - No peligrosa,BRONX,5,2025-05-01,145
+Otra,C - Inmediatamente peligrosa,QUEENS,5,2025-05-01,121
+Puertas y ventanas,B - Peligrosa,STATEN ISLAND,3,2025-03-01,86
+Otra,Otra,MANHATTAN,4,2025-04-01,18
+Otra,A - No peligrosa,BROOKLYN,1,2025-01-01,323
+Eléctrico,C - Inmediatamente peligrosa,BROOKLYN,1,2025-01-01,103
+Seguridad contra incendios,A - No peligrosa,BRONX,1,2025-01-01,248
+Plomería y agua,C - Inmediatamente peligrosa,MANHATTAN,1,2025-01-01,769
+Plomería y agua,A - No peligrosa,STATEN ISLAND,1,2025-01-01,19
+Plagas,B - Peligrosa,QUEENS,1,2025-01-01,148
+Puertas y ventanas,C - Inmediatamente peligrosa,BRONX,2,2025-02-01,3046
+Pintura y yeso,C - Inmediatamente peligrosa,MANHATTAN,2,2025-02-01,135
+Otra,B - Peligrosa,QUEENS,2,2025-02-01,412
+Plagas,C - Inmediatamente peligrosa,STATEN ISLAND,2,2025-02-01,85
+Pintura con plomo,C - Inmediatamente peligrosa,STATEN ISLAND,1,2025-01-01,26
+Moho,C - Inmediatamente peligrosa,MANHATTAN,1,2025-01-01,36
+Puertas y ventanas,C - Inmediatamente peligrosa,MANHATTAN,10,2025-10-01,1418
+Seguridad contra incendios,C - Inmediatamente peligrosa,BROOKLYN,10,2025-10-01,573
+Puertas y ventanas,A - No peligrosa,BROOKLYN,10,2025-10-01,161
+Eléctrico,C - Inmediatamente peligrosa,BRONX,10,2025-10-01,104
+Moho,B - Peligrosa,QUEENS,10,2025-10-01,154
+Otra,B - Peligrosa,MANHATTAN,11,2025-11-01,733
+Seguridad contra incendios,A - No peligrosa,MANHATTAN,11,2025-11-01,79
+Moho,B - Peligrosa,STATEN ISLAND,10,2025-10-01,37
+Moho,B - Peligrosa,STATEN ISLAND,11,2025-11-01,29
+Puertas y ventanas,A - No peligrosa,BRONX,6,2025-06-01,151
+Eléctrico,A - No peligrosa,STATEN ISLAND,6,2025-06-01,33
+Plagas,B - Peligrosa,BRONX,6,2025-06-01,132
+Plomería y agua,A - No peligrosa,MANHATTAN,6,2025-06-01,173
+Pintura y yeso,C - Inmediatamente peligrosa,MANHATTAN,6,2025-06-01,117
+Calefacción,B - Peligrosa,STATEN ISLAND,6,2025-06-01,4
+Moho,C - Inmediatamente peligrosa,MANHATTAN,12,2025-12-01,29
+Moho,C - Inmediatamente peligrosa,STATEN ISLAND,12,2025-12-01,10
+Pintura y yeso,B - Peligrosa,QUEENS,7,2025-07-01,348
+Plomería y agua,C - Inmediatamente peligrosa,MANHATTAN,7,2025-07-01,387
+Plagas,C - Inmediatamente peligrosa,QUEENS,7,2025-07-01,311
+Plomería y agua,B - Peligrosa,MANHATTAN,8,2025-08-01,1643
+Calefacción,B - Peligrosa,BRONX,8,2025-08-01,112
+Calefacción,A - No peligrosa,BRONX,8,2025-08-01,110
+Administrativa,B - Peligrosa,BRONX,8,2025-08-01,33
+Pintura con plomo,C - Inmediatamente peligrosa,MANHATTAN,8,2025-08-01,274
+Eléctrico,A - No peligrosa,MANHATTAN,9,2025-09-01,35
+Pintura y yeso,A - No peligrosa,BROOKLYN,9,2025-09-01,1532
+Pintura y yeso,C - Inmediatamente peligrosa,STATEN ISLAND,8,2025-08-01,25
+Moho,C - Inmediatamente peligrosa,QUEENS,9,2025-09-01,12
+Plagas,C - Inmediatamente peligrosa,QUEENS,3,2025-03-01,328
+Administrativa,A - No peligrosa,QUEENS,3,2025-03-01,123
+Puertas y ventanas,A - No peligrosa,BROOKLYN,3,2025-03-01,129
+Calefacción,B - Peligrosa,BRONX,4,2025-04-01,111
+Seguridad contra incendios,A - No peligrosa,BRONX,4,2025-04-01,286
+Pintura y yeso,C - Inmediatamente peligrosa,BROOKLYN,4,2025-04-01,176
+Puertas y ventanas,A - No peligrosa,QUEENS,4,2025-04-01,99
+Seguridad contra incendios,C - Inmediatamente peligrosa,STATEN ISLAND,4,2025-04-01,24
+Pintura y yeso,B - Peligrosa,QUEENS,5,2025-05-01,566
+Moho,B - Peligrosa,QUEENS,5,2025-05-01,185
+Otra,Otra,MANHATTAN,5,2025-05-01,27
+Puertas y ventanas,A - No peligrosa,STATEN ISLAND,4,2025-04-01,7
+Eléctrico,B - Peligrosa,BRONX,1,2025-01-01,593
+Puertas y ventanas,B - Peligrosa,STATEN ISLAND,2,2025-02-01,84
+Seguridad contra incendios,C - Inmediatamente peligrosa,MANHATTAN,2,2025-02-01,298
+Plomería y agua,A - No peligrosa,BRONX,10,2025-10-01,510
+Eléctrico,B - Peligrosa,QUEENS,10,2025-10-01,140
+Calefacción,A - No peligrosa,BRONX,10,2025-10-01,108
+Otra,C - Inmediatamente peligrosa,QUEENS,11,2025-11-01,165
+Otra,B - Peligrosa,QUEENS,11,2025-11-01,443
+Plagas,C - Inmediatamente peligrosa,BRONX,6,2025-06-01,1576
+Pintura y yeso,B - Peligrosa,BROOKLYN,6,2025-06-01,1245
+Plomería y agua,B - Peligrosa,BROOKLYN,6,2025-06-01,1506
+Plomería y agua,C - Inmediatamente peligrosa,BROOKLYN,6,2025-06-01,620
+Plagas,C - Inmediatamente peligrosa,QUEENS,6,2025-06-01,395
+Plomería y agua,C - Inmediatamente peligrosa,BRONX,6,2025-06-01,598
+Eléctrico,C - Inmediatamente peligrosa,BROOKLYN,6,2025-06-01,77
+Eléctrico,C - Inmediatamente peligrosa,STATEN ISLAND,6,2025-06-01,13
+Seguridad contra incendios,B - Peligrosa,QUEENS,12,2025-12-01,871
+Puertas y ventanas,C - Inmediatamente peligrosa,STATEN ISLAND,12,2025-12-01,88
+Otra,B - Peligrosa,BRONX,12,2025-12-01,1345
+Plomería y agua,A - No peligrosa,STATEN ISLAND,12,2025-12-01,29
+Moho,B - Peligrosa,BRONX,12,2025-12-01,536
+Moho,B - Peligrosa,STATEN ISLAND,12,2025-12-01,27
+Plomería y agua,A - No peligrosa,STATEN ISLAND,7,2025-07-01,32
+Eléctrico,C - Inmediatamente peligrosa,MANHATTAN,7,2025-07-01,50
+Moho,B - Peligrosa,QUEENS,7,2025-07-01,150
+Moho,B - Peligrosa,MANHATTAN,7,2025-07-01,243
+Otra,A - No peligrosa,BROOKLYN,8,2025-08-01,363
+Puertas y ventanas,B - Peligrosa,QUEENS,8,2025-08-01,360
+Administrativa,A - No peligrosa,QUEENS,8,2025-08-01,144
+Pintura con plomo,C - Inmediatamente peligrosa,STATEN ISLAND,8,2025-08-01,17
+Otra,A - No peligrosa,QUEENS,9,2025-09-01,266
+Otra,Otra,MANHATTAN,9,2025-09-01,28
+Eléctrico,C - Inmediatamente peligrosa,BROOKLYN,7,2025-07-01,107
+Administrativa,Otra,BRONX,8,2025-08-01,25
+Calefacción,B - Peligrosa,STATEN ISLAND,9,2025-09-01,15
+Pintura con plomo,B - Peligrosa,QUEENS,8,2025-08-01,17
+Puertas y ventanas,A - No peligrosa,STATEN ISLAND,7,2025-07-01,11
+Otra,A - No peligrosa,QUEENS,3,2025-03-01,188
+Otra,B - Peligrosa,MANHATTAN,4,2025-04-01,793
+Pintura y yeso,B - Peligrosa,BROOKLYN,4,2025-04-01,1596
+Pintura con plomo,C - Inmediatamente peligrosa,MANHATTAN,4,2025-04-01,303
+Calefacción,C - Inmediatamente peligrosa,QUEENS,4,2025-04-01,170
+Seguridad contra incendios,B - Peligrosa,QUEENS,5,2025-05-01,791
+Calefacción,C - Inmediatamente peligrosa,BROOKLYN,5,2025-05-01,296
+Otra,C - Inmediatamente peligrosa,MANHATTAN,5,2025-05-01,145
+Puertas y ventanas,A - No peligrosa,MANHATTAN,5,2025-05-01,83
+Puertas y ventanas,A - No peligrosa,QUEENS,5,2025-05-01,103
+Administrativa,B - Peligrosa,QUEENS,3,2025-03-01,22
+Eléctrico,A - No peligrosa,MANHATTAN,3,2025-03-01,27
+Puertas y ventanas,A - No peligrosa,BRONX,1,2025-01-01,203
+Puertas y ventanas,B - Peligrosa,QUEENS,1,2025-01-01,424
+Seguridad contra incendios,C - Inmediatamente peligrosa,STATEN ISLAND,1,2025-01-01,35
+Calefacción,B - Peligrosa,BRONX,1,2025-01-01,225
+Otra,B - Peligrosa,STATEN ISLAND,1,2025-01-01,91
+Pintura con plomo,C - Inmediatamente peligrosa,QUEENS,2,2025-02-01,230
+Calefacción,B - Peligrosa,STATEN ISLAND,1,2025-01-01,15
+Eléctrico,C - Inmediatamente peligrosa,MANHATTAN,2,2025-02-01,40
+Otra,A - No peligrosa,MANHATTAN,10,2025-10-01,215
+Otra,Otra,STATEN ISLAND,10,2025-10-01,4
+Eléctrico,B - Peligrosa,STATEN ISLAND,10,2025-10-01,39
+Seguridad contra incendios,A - No peligrosa,BROOKLYN,11,2025-11-01,174
+Plagas,B - Peligrosa,BRONX,11,2025-11-01,100
+Otra,A - No peligrosa,BROOKLYN,11,2025-11-01,311
+Calefacción,A - No peligrosa,BRONX,11,2025-11-01,92
+Administrativa,B - Peligrosa,BRONX,11,2025-11-01,20
+Puertas y ventanas,A - No peligrosa,MANHATTAN,6,2025-06-01,89
+Calefacción,A - No peligrosa,STATEN ISLAND,6,2025-06-01,5
+Eléctrico,B - Peligrosa,BROOKLYN,12,2025-12-01,553
+Moho,A - No peligrosa,BROOKLYN,12,2025-12-01,474
+Administrativa,A - No peligrosa,BROOKLYN,12,2025-12-01,215
+Seguridad contra incendios,C - Inmediatamente peligrosa,QUEENS,12,2025-12-01,311
+Calefacción,B - Peligrosa,QUEENS,12,2025-12-01,84
+Calefacción,B - Peligrosa,MANHATTAN,12,2025-12-01,62
+Puertas y ventanas,C - Inmediatamente peligrosa,BRONX,7,2025-07-01,2521
+Plomería y agua,C - Inmediatamente peligrosa,QUEENS,7,2025-07-01,185
+Puertas y ventanas,B - Peligrosa,STATEN ISLAND,8,2025-08-01,104
+Pintura y yeso,A - No peligrosa,MANHATTAN,8,2025-08-01,1173
+Pintura con plomo,B - Peligrosa,BRONX,8,2025-08-01,71
+Seguridad contra incendios,B - Peligrosa,QUEENS,9,2025-09-01,895
+Eléctrico,A - No peligrosa,BRONX,9,2025-09-01,98
+Eléctrico,B - Peligrosa,STATEN ISLAND,7,2025-07-01,65
+Otra,C - Inmediatamente peligrosa,QUEENS,3,2025-03-01,113
+Pintura y yeso,A - No peligrosa,MANHATTAN,3,2025-03-01,738
+Seguridad contra incendios,C - Inmediatamente peligrosa,MANHATTAN,3,2025-03-01,433
+Seguridad contra incendios,B - Peligrosa,STATEN ISLAND,3,2025-03-01,93
+Puertas y ventanas,C - Inmediatamente peligrosa,STATEN ISLAND,3,2025-03-01,76
+Seguridad contra incendios,C - Inmediatamente peligrosa,MANHATTAN,4,2025-04-01,463
+Seguridad contra incendios,A - No peligrosa,BROOKLYN,4,2025-04-01,239
+Eléctrico,B - Peligrosa,BROOKLYN,5,2025-05-01,450
+Plomería y agua,B - Peligrosa,STATEN ISLAND,5,2025-05-01,135
+Otra,Otra,STATEN ISLAND,4,2025-04-01,6
+Moho,C - Inmediatamente peligrosa,BRONX,1,2025-01-01,168
+Otra,B - Peligrosa,QUEENS,1,2025-01-01,400
+Eléctrico,C - Inmediatamente peligrosa,BRONX,1,2025-01-01,155
+Administrativa,A - No peligrosa,STATEN ISLAND,1,2025-01-01,8
+Pintura y yeso,A - No peligrosa,QUEENS,2,2025-02-01,459
+Calefacción,A - No peligrosa,MANHATTAN,2,2025-02-01,23
+Administrativa,B - Peligrosa,BROOKLYN,2,2025-02-01,14
+Plomería y agua,A - No peligrosa,MANHATTAN,10,2025-10-01,173
+Seguridad contra incendios,A - No peligrosa,BROOKLYN,10,2025-10-01,254
+Plomería y agua,B - Peligrosa,QUEENS,11,2025-11-01,630
+Administrativa,Otra,BROOKLYN,11,2025-11-01,30100
+Administrativa,A - No peligrosa,BRONX,11,2025-11-01,170
+Administrativa,Otra,BRONX,10,2025-10-01,44
+Seguridad contra incendios,B - Peligrosa,BROOKLYN,6,2025-06-01,1886
+Eléctrico,B - Peligrosa,BRONX,6,2025-06-01,499
+Plomería y agua,A - No peligrosa,QUEENS,6,2025-06-01,186
+Moho,C - Inmediatamente peligrosa,STATEN ISLAND,6,2025-06-01,10
+Moho,A - No peligrosa,BRONX,12,2025-12-01,454
+Puertas y ventanas,C - Inmediatamente peligrosa,QUEENS,12,2025-12-01,1205
+Plomería y agua,B - Peligrosa,QUEENS,12,2025-12-01,532
+Puertas y ventanas,A - No peligrosa,BROOKLYN,12,2025-12-01,133
+Plomería y agua,A - No peligrosa,QUEENS,12,2025-12-01,151
+Plagas,C - Inmediatamente peligrosa,QUEENS,12,2025-12-01,393
+Otra,Otra,BRONX,12,2025-12-01,31
+Pintura con plomo,B - Peligrosa,BROOKLYN,12,2025-12-01,49
+Eléctrico,A - No peligrosa,MANHATTAN,12,2025-12-01,14
+Eléctrico,C - Inmediatamente peligrosa,MANHATTAN,12,2025-12-01,16
+Seguridad contra incendios,B - Peligrosa,QUEENS,7,2025-07-01,621
+Moho,C - Inmediatamente peligrosa,BROOKLYN,7,2025-07-01,104
+Pintura y yeso,B - Peligrosa,STATEN ISLAND,7,2025-07-01,114
+Pintura y yeso,B - Peligrosa,STATEN ISLAND,8,2025-08-01,125
+Otra,Otra,BRONX,8,2025-08-01,23
+Moho,A - No peligrosa,BRONX,9,2025-09-01,469
+Plomería y agua,C - Inmediatamente peligrosa,MANHATTAN,9,2025-09-01,564
+Otra,A - No peligrosa,STATEN ISLAND,9,2025-09-01,39
+Moho,C - Inmediatamente peligrosa,MANHATTAN,9,2025-09-01,36
+Moho,C - Inmediatamente peligrosa,STATEN ISLAND,9,2025-09-01,5
+Administrativa,B - Peligrosa,MANHATTAN,9,2025-09-01,6
+Plomería y agua,C - Inmediatamente peligrosa,BRONX,3,2025-03-01,1467
+Calefacción,C - Inmediatamente peligrosa,BRONX,3,2025-03-01,916
+Calefacción,B - Peligrosa,BRONX,3,2025-03-01,162
+Puertas y ventanas,B - Peligrosa,MANHATTAN,3,2025-03-01,448
+Eléctrico,C - Inmediatamente peligrosa,MANHATTAN,3,2025-03-01,34
+Eléctrico,A - No peligrosa,STATEN ISLAND,3,2025-03-01,8
+Otra,C - Inmediatamente peligrosa,BROOKLYN,4,2025-04-01,300
+Plagas,B - Peligrosa,BRONX,4,2025-04-01,123
+Plomería y agua,C - Inmediatamente peligrosa,QUEENS,4,2025-04-01,285
+Plomería y agua,B - Peligrosa,BRONX,5,2025-05-01,2605
+Eléctrico,C - Inmediatamente peligrosa,BROOKLYN,5,2025-05-01,102
+Plagas,C - Inmediatamente peligrosa,QUEENS,5,2025-05-01,410
+Otra,B - Peligrosa,BRONX,5,2025-05-01,1907
+Plagas,C - Inmediatamente peligrosa,STATEN ISLAND,5,2025-05-01,59
+Otra,Otra,STATEN ISLAND,3,2025-03-01,3
+Pintura con plomo,B - Peligrosa,MANHATTAN,5,2025-05-01,4
+Pintura y yeso,B - Peligrosa,QUEENS,1,2025-01-01,497
+Seguridad contra incendios,C - Inmediatamente peligrosa,MANHATTAN,1,2025-01-01,367
+Eléctrico,C - Inmediatamente peligrosa,QUEENS,1,2025-01-01,26
+Seguridad contra incendios,B - Peligrosa,STATEN ISLAND,2,2025-02-01,108
+Calefacción,B - Peligrosa,QUEENS,2,2025-02-01,30
+Puertas y ventanas,B - Peligrosa,QUEENS,10,2025-10-01,418
+Pintura y yeso,B - Peligrosa,QUEENS,10,2025-10-01,467
+Moho,A - No peligrosa,MANHATTAN,10,2025-10-01,249
+Seguridad contra incendios,A - No peligrosa,MANHATTAN,10,2025-10-01,81
+Calefacción,C - Inmediatamente peligrosa,MANHATTAN,11,2025-11-01,1045
+Pintura y yeso,A - No peligrosa,MANHATTAN,11,2025-11-01,578
+Plagas,B - Peligrosa,STATEN ISLAND,11,2025-11-01,79
+Administrativa,Otra,MANHATTAN,11,2025-11-01,5944
+Puertas y ventanas,A - No peligrosa,QUEENS,11,2025-11-01,88
+Calefacción,A - No peligrosa,QUEENS,11,2025-11-01,19
+Plagas,A - No peligrosa,QUEENS,10,2025-10-01,1
+Moho,B - Peligrosa,MANHATTAN,6,2025-06-01,262
+Pintura y yeso,C - Inmediatamente peligrosa,STATEN ISLAND,6,2025-06-01,15
+Plomería y agua,C - Inmediatamente peligrosa,BRONX,12,2025-12-01,1617
+Puertas y ventanas,B - Peligrosa,QUEENS,12,2025-12-01,478
+Administrativa,Otra,BROOKLYN,12,2025-12-01,52
+Otra,A - No peligrosa,BROOKLYN,7,2025-07-01,450
+Puertas y ventanas,A - No peligrosa,BRONX,8,2025-08-01,248
+Plomería y agua,B - Peligrosa,BRONX,8,2025-08-01,2927
+Plomería y agua,C - Inmediatamente peligrosa,BROOKLYN,8,2025-08-01,592
+Seguridad contra incendios,A - No peligrosa,BRONX,8,2025-08-01,422
+Plomería y agua,C - Inmediatamente peligrosa,MANHATTAN,8,2025-08-01,592
+Seguridad contra incendios,A - No peligrosa,BROOKLYN,8,2025-08-01,252
+Plomería y agua,C - Inmediatamente peligrosa,BROOKLYN,9,2025-09-01,623
+Plagas,B - Peligrosa,QUEENS,9,2025-09-01,150
+Calefacción,B - Peligrosa,BROOKLYN,9,2025-09-01,52
+Calefacción,A - No peligrosa,QUEENS,9,2025-09-01,24
+Calefacción,C - Inmediatamente peligrosa,STATEN ISLAND,8,2025-08-01,8
+Plagas,A - No peligrosa,QUEENS,8,2025-08-01,1
+Eléctrico,B - Peligrosa,BRONX,3,2025-03-01,626
+Pintura con plomo,C - Inmediatamente peligrosa,BRONX,3,2025-03-01,857
+Seguridad contra incendios,C - Inmediatamente peligrosa,QUEENS,3,2025-03-01,298
+Plagas,C - Inmediatamente peligrosa,STATEN ISLAND,3,2025-03-01,88
+Seguridad contra incendios,B - Peligrosa,QUEENS,3,2025-03-01,717
+Administrativa,Otra,BROOKLYN,3,2025-03-01,47
+Moho,A - No peligrosa,QUEENS,3,2025-03-01,161
+Calefacción,C - Inmediatamente peligrosa,QUEENS,3,2025-03-01,252
+Otra,A - No peligrosa,MANHATTAN,4,2025-04-01,138
+Plomería y agua,B - Peligrosa,BROOKLYN,4,2025-04-01,1688
+Moho,B - Peligrosa,MANHATTAN,4,2025-04-01,194
+Pintura y yeso,B - Peligrosa,BROOKLYN,5,2025-05-01,1620
+Moho,A - No peligrosa,BRONX,5,2025-05-01,580
+Plagas,B - Peligrosa,STATEN ISLAND,5,2025-05-01,54
+Moho,A - No peligrosa,MANHATTAN,3,2025-03-01,204
+Calefacción,B - Peligrosa,STATEN ISLAND,5,2025-05-01,2
+Administrativa,Otra,MANHATTAN,4,2025-04-01,1
+Otra,Otra,MANHATTAN,1,2025-01-01,85
+Pintura y yeso,A - No peligrosa,MANHATTAN,2,2025-02-01,669
+Seguridad contra incendios,A - No peligrosa,QUEENS,2,2025-02-01,159
+Pintura con plomo,C - Inmediatamente peligrosa,BROOKLYN,2,2025-02-01,498
+Administrativa,A - No peligrosa,BRONX,2,2025-02-01,213
+Plagas,B - Peligrosa,QUEENS,2,2025-02-01,101
+Moho,C - Inmediatamente peligrosa,BRONX,2,2025-02-01,132
+Otra,B - Peligrosa,BROOKLYN,10,2025-10-01,1833
+Puertas y ventanas,A - No peligrosa,BRONX,11,2025-11-01,157
+Otra,C - Inmediatamente peligrosa,BRONX,11,2025-11-01,475
+Plomería y agua,A - No peligrosa,MANHATTAN,11,2025-11-01,130
+Eléctrico,C - Inmediatamente peligrosa,BRONX,11,2025-11-01,94
+Administrativa,Otra,BRONX,11,2025-11-01,9424
+Calefacción,B - Peligrosa,MANHATTAN,10,2025-10-01,37
+Moho,C - Inmediatamente peligrosa,STATEN ISLAND,11,2025-11-01,8
+Seguridad contra incendios,B - Peligrosa,QUEENS,6,2025-06-01,844
+Plomería y agua,C - Inmediatamente peligrosa,QUEENS,6,2025-06-01,205
+Pintura y yeso,B - Peligrosa,MANHATTAN,6,2025-06-01,979
+Pintura y yeso,C - Inmediatamente peligrosa,BROOKLYN,6,2025-06-01,191
+Administrativa,B - Peligrosa,MANHATTAN,6,2025-06-01,7
+Calefacción,C - Inmediatamente peligrosa,STATEN ISLAND,6,2025-06-01,12
+Plomería y agua,C - Inmediatamente peligrosa,MANHATTAN,12,2025-12-01,807
+Eléctrico,C - Inmediatamente peligrosa,QUEENS,12,2025-12-01,38
+Otra,C - Inmediatamente peligrosa,MANHATTAN,12,2025-12-01,159
+Eléctrico,A - No peligrosa,BROOKLYN,12,2025-12-01,61
+Calefacción,C - Inmediatamente peligrosa,BROOKLYN,7,2025-07-01,204
+Seguridad contra incendios,B - Peligrosa,BRONX,7,2025-07-01,2946
+Otra,A - No peligrosa,BRONX,7,2025-07-01,487
+Moho,A - No peligrosa,QUEENS,7,2025-07-01,143
+Plomería y agua,A - No peligrosa,BRONX,8,2025-08-01,512
+Moho,A - No peligrosa,QUEENS,8,2025-08-01,156
+Plomería y agua,B - Peligrosa,STATEN ISLAND,9,2025-09-01,129
+Seguridad contra incendios,A - No peligrosa,BROOKLYN,9,2025-09-01,334
+Plagas,B - Peligrosa,MANHATTAN,9,2025-09-01,58
+Eléctrico,A - No peligrosa,BROOKLYN,9,2025-09-01,72
+Seguridad contra incendios,A - No peligrosa,MANHATTAN,7,2025-07-01,73
+Seguridad contra incendios,C - Inmediatamente peligrosa,STATEN ISLAND,7,2025-07-01,38
+Administrativa,B - Peligrosa,QUEENS,9,2025-09-01,18
+Pintura y yeso,B - Peligrosa,BRONX,4,2025-04-01,2178
+Otra,B - Peligrosa,QUEENS,4,2025-04-01,404
+Calefacción,A - No peligrosa,BROOKLYN,4,2025-04-01,135
+Otra,B - Peligrosa,STATEN ISLAND,4,2025-04-01,70
+Eléctrico,B - Peligrosa,QUEENS,4,2025-04-01,113
+Calefacción,A - No peligrosa,QUEENS,4,2025-04-01,36
+Eléctrico,B - Peligrosa,BRONX,5,2025-05-01,539
+Puertas y ventanas,B - Peligrosa,QUEENS,5,2025-05-01,477
+Seguridad contra incendios,C - Inmediatamente peligrosa,MANHATTAN,5,2025-05-01,356
+Otra,Otra,BROOKLYN,4,2025-04-01,25
+Eléctrico,C - Inmediatamente peligrosa,STATEN ISLAND,3,2025-03-01,3
+Eléctrico,A - No peligrosa,STATEN ISLAND,4,2025-04-01,3
+Pintura y yeso,A - No peligrosa,MANHATTAN,1,2025-01-01,584
+Seguridad contra incendios,C - Inmediatamente peligrosa,QUEENS,1,2025-01-01,402
+Eléctrico,B - Peligrosa,BROOKLYN,1,2025-01-01,501
+Pintura con plomo,C - Inmediatamente peligrosa,STATEN ISLAND,2,2025-02-01,14
+Moho,A - No peligrosa,BRONX,10,2025-10-01,568
+Puertas y ventanas,C - Inmediatamente peligrosa,BROOKLYN,10,2025-10-01,2269
+Otra,A - No peligrosa,BRONX,10,2025-10-01,567
+Pintura y yeso,A - No peligrosa,QUEENS,10,2025-10-01,695
+Otra,C - Inmediatamente peligrosa,MANHATTAN,10,2025-10-01,275
+Seguridad contra incendios,B - Peligrosa,QUEENS,11,2025-11-01,930
+Pintura y yeso,A - No peligrosa,BRONX,11,2025-11-01,1509
+Pintura y yeso,C - Inmediatamente peligrosa,BRONX,11,2025-11-01,179
+Seguridad contra incendios,A - No peligrosa,QUEENS,11,2025-11-01,115
+Moho,B - Peligrosa,BRONX,6,2025-06-01,538
+Seguridad contra incendios,B - Peligrosa,STATEN ISLAND,6,2025-06-01,118
+Pintura y yeso,B - Peligrosa,BRONX,12,2025-12-01,1381
+Otra,A - No peligrosa,BRONX,12,2025-12-01,376
+Pintura y yeso,A - No peligrosa,MANHATTAN,12,2025-12-01,659
+Seguridad contra incendios,A - No peligrosa,BRONX,12,2025-12-01,212
+Pintura y yeso,C - Inmediatamente peligrosa,BROOKLYN,12,2025-12-01,191
+Plomería y agua,B - Peligrosa,MANHATTAN,7,2025-07-01,1083
+Eléctrico,B - Peligrosa,BRONX,7,2025-07-01,614
+Puertas y ventanas,A - No peligrosa,MANHATTAN,7,2025-07-01,56
+Plomería y agua,B - Peligrosa,QUEENS,8,2025-08-01,562
+Calefacción,C - Inmediatamente peligrosa,MANHATTAN,8,2025-08-01,176
+Seguridad contra incendios,C - Inmediatamente peligrosa,MANHATTAN,9,2025-09-01,326
+Plomería y agua,B - Peligrosa,BROOKLYN,9,2025-09-01,1862
+Otra,C - Inmediatamente peligrosa,QUEENS,9,2025-09-01,147
+Puertas y ventanas,A - No peligrosa,QUEENS,9,2025-09-01,120
+Eléctrico,B - Peligrosa,STATEN ISLAND,8,2025-08-01,55
+Otra,Otra,STATEN ISLAND,9,2025-09-01,3
+Moho,A - No peligrosa,BROOKLYN,4,2025-04-01,395
+Plomería y agua,B - Peligrosa,QUEENS,4,2025-04-01,673
+Pintura y yeso,C - Inmediatamente peligrosa,QUEENS,4,2025-04-01,59
+Eléctrico,B - Peligrosa,STATEN ISLAND,4,2025-04-01,25
+Eléctrico,C - Inmediatamente peligrosa,BROOKLYN,4,2025-04-01,80
+Plagas,C - Inmediatamente peligrosa,BROOKLYN,5,2025-05-01,1347
+Administrativa,A - No peligrosa,QUEENS,5,2025-05-01,167
+Plomería y agua,A - No peligrosa,MANHATTAN,5,2025-05-01,164
+Pintura con plomo,B - Peligrosa,QUEENS,5,2025-05-01,9
+Pintura y yeso,C - Inmediatamente peligrosa,MANHATTAN,3,2025-03-01,107
+Seguridad contra incendios,C - Inmediatamente peligrosa,BROOKLYN,1,2025-01-01,694
+Plomería y agua,A - No peligrosa,BRONX,1,2025-01-01,450
+Calefacción,A - No peligrosa,BROOKLYN,1,2025-01-01,96
+Pintura y yeso,B - Peligrosa,BROOKLYN,2,2025-02-01,1320
+Seguridad contra incendios,C - Inmediatamente peligrosa,BRONX,2,2025-02-01,593
+Puertas y ventanas,B - Peligrosa,BRONX,2,2025-02-01,1508
+Plomería y agua,C - Inmediatamente peligrosa,QUEENS,2,2025-02-01,304
+Pintura y yeso,B - Peligrosa,STATEN ISLAND,2,2025-02-01,79
+Calefacción,B - Peligrosa,MANHATTAN,2,2025-02-01,53
+Calefacción,A - No peligrosa,BROOKLYN,2,2025-02-01,78
+Seguridad contra incendios,B - Peligrosa,MANHATTAN,10,2025-10-01,1247
+Otra,C - Inmediatamente peligrosa,BROOKLYN,10,2025-10-01,387
+Plagas,B - Peligrosa,BROOKLYN,11,2025-11-01,171
+Seguridad contra incendios,B - Peligrosa,STATEN ISLAND,11,2025-11-01,142
+Eléctrico,C - Inmediatamente peligrosa,STATEN ISLAND,11,2025-11-01,4
+Plomería y agua,B - Peligrosa,MANHATTAN,6,2025-06-01,1166
+Plagas,C - Inmediatamente peligrosa,BROOKLYN,6,2025-06-01,944
+Plagas,A - No peligrosa,QUEENS,6,2025-06-01,15041
+Calefacción,A - No peligrosa,BRONX,12,2025-12-01,94
+Puertas y ventanas,C - Inmediatamente peligrosa,BRONX,12,2025-12-01,2590
+Otra,A - No peligrosa,BROOKLYN,12,2025-12-01,258
+Plagas,C - Inmediatamente peligrosa,STATEN ISLAND,12,2025-12-01,73
+Pintura con plomo,C - Inmediatamente peligrosa,STATEN ISLAND,12,2025-12-01,9
+Seguridad contra incendios,B - Peligrosa,BROOKLYN,7,2025-07-01,2148
+Otra,B - Peligrosa,QUEENS,7,2025-07-01,323
+Puertas y ventanas,C - Inmediatamente peligrosa,MANHATTAN,7,2025-07-01,728
+Puertas y ventanas,A - No peligrosa,BRONX,7,2025-07-01,189
+Pintura y yeso,C - Inmediatamente peligrosa,BRONX,7,2025-07-01,255
+Pintura y yeso,C - Inmediatamente peligrosa,BROOKLYN,7,2025-07-01,196
+Otra,C - Inmediatamente peligrosa,BROOKLYN,7,2025-07-01,318
+Pintura con plomo,B - Peligrosa,BRONX,7,2025-07-01,85
+Eléctrico,B - Peligrosa,BRONX,8,2025-08-01,636
+Administrativa,B - Peligrosa,QUEENS,8,2025-08-01,17
+Puertas y ventanas,B - Peligrosa,MANHATTAN,9,2025-09-01,586
+Calefacción,A - No peligrosa,BROOKLYN,9,2025-09-01,122
+Calefacción,B - Peligrosa,MANHATTAN,9,2025-09-01,67
+Calefacción,C - Inmediatamente peligrosa,MANHATTAN,9,2025-09-01,185
+Pintura con plomo,B - Peligrosa,BROOKLYN,9,2025-09-01,117
+Otra,C - Inmediatamente peligrosa,MANHATTAN,9,2025-09-01,254
+Moho,A - No peligrosa,STATEN ISLAND,9,2025-09-01,17
+Administrativa,B - Peligrosa,MANHATTAN,8,2025-08-01,2
+Calefacción,A - No peligrosa,BROOKLYN,3,2025-03-01,101
+Puertas y ventanas,C - Inmediatamente peligrosa,MANHATTAN,3,2025-03-01,1369
+Eléctrico,C - Inmediatamente peligrosa,BRONX,3,2025-03-01,127
+Plomería y agua,C - Inmediatamente peligrosa,STATEN ISLAND,3,2025-03-01,70
+Seguridad contra incendios,C - Inmediatamente peligrosa,BRONX,4,2025-04-01,729
+Pintura con plomo,B - Peligrosa,BROOKLYN,4,2025-04-01,65
+Seguridad contra incendios,A - No peligrosa,BROOKLYN,5,2025-05-01,267
+Otra,B - Peligrosa,STATEN ISLAND,5,2025-05-01,101
+Eléctrico,A - No peligrosa,MANHATTAN,5,2025-05-01,23
+Otra,C - Inmediatamente peligrosa,MANHATTAN,1,2025-01-01,134
+Plomería y agua,A - No peligrosa,QUEENS,1,2025-01-01,210
+Puertas y ventanas,C - Inmediatamente peligrosa,MANHATTAN,2,2025-02-01,1076
+Administrativa,A - No peligrosa,QUEENS,2,2025-02-01,93
+Seguridad contra incendios,B - Peligrosa,MANHATTAN,2,2025-02-01,905
+Eléctrico,A - No peligrosa,BRONX,2,2025-02-01,75
+Eléctrico,B - Peligrosa,STATEN ISLAND,1,2025-01-01,38
+Eléctrico,A - No peligrosa,MANHATTAN,2,2025-02-01,20
+Eléctrico,A - No peligrosa,BRONX,10,2025-10-01,96
+Puertas y ventanas,C - Inmediatamente peligrosa,BRONX,11,2025-11-01,2402
+Pintura y yeso,C - Inmediatamente peligrosa,MANHATTAN,11,2025-11-01,94
+Seguridad contra incendios,A - No peligrosa,STATEN ISLAND,11,2025-11-01,9
+Plagas,A - No peligrosa,STATEN ISLAND,6,2025-06-01,663
+Administrativa,Otra,BROOKLYN,6,2025-06-01,22
+Calefacción,A - No peligrosa,QUEENS,6,2025-06-01,16
+Seguridad contra incendios,C - Inmediatamente peligrosa,BROOKLYN,12,2025-12-01,603
+Calefacción,B - Peligrosa,BROOKLYN,12,2025-12-01,154
+Pintura con plomo,C - Inmediatamente peligrosa,QUEENS,7,2025-07-01,167
+Moho,C - Inmediatamente peligrosa,BRONX,8,2025-08-01,120
+Moho,B - Peligrosa,BROOKLYN,9,2025-09-01,462
+Puertas y ventanas,A - No peligrosa,BROOKLYN,9,2025-09-01,190
+Otra,Otra,BROOKLYN,9,2025-09-01,47
+Administrativa,Otra,STATEN ISLAND,7,2025-07-01,15
+Calefacción,B - Peligrosa,STATEN ISLAND,7,2025-07-01,8
+Plomería y agua,A - No peligrosa,BRONX,3,2025-03-01,441
+Plomería y agua,C - Inmediatamente peligrosa,MANHATTAN,3,2025-03-01,624
+Calefacción,B - Peligrosa,MANHATTAN,3,2025-03-01,46
+Puertas y ventanas,A - No peligrosa,STATEN ISLAND,3,2025-03-01,16
+Seguridad contra incendios,B - Peligrosa,MANHATTAN,4,2025-04-01,1146
+Eléctrico,C - Inmediatamente peligrosa,MANHATTAN,4,2025-04-01,37
+Puertas y ventanas,A - No peligrosa,BRONX,4,2025-04-01,190
+Plomería y agua,B - Peligrosa,MANHATTAN,5,2025-05-01,1060
+Moho,A - No peligrosa,BROOKLYN,5,2025-05-01,413
+Puertas y ventanas,C - Inmediatamente peligrosa,STATEN ISLAND,5,2025-05-01,54
+Administrativa,B - Peligrosa,MANHATTAN,4,2025-04-01,7
+Calefacción,B - Peligrosa,BROOKLYN,1,2025-01-01,164
+Pintura y yeso,B - Peligrosa,MANHATTAN,1,2025-01-01,612
+Moho,B - Peligrosa,MANHATTAN,1,2025-01-01,182
+Eléctrico,A - No peligrosa,MANHATTAN,1,2025-01-01,13
+Seguridad contra incendios,B - Peligrosa,BRONX,2,2025-02-01,2353
+Plomería y agua,A - No peligrosa,BROOKLYN,2,2025-02-01,263
+Plagas,B - Peligrosa,STATEN ISLAND,2,2025-02-01,43
+Plomería y agua,B - Peligrosa,QUEENS,10,2025-10-01,635
+Eléctrico,B - Peligrosa,BROOKLYN,10,2025-10-01,485
+Pintura con plomo,C - Inmediatamente peligrosa,BRONX,10,2025-10-01,754
+Moho,C - Inmediatamente peligrosa,BROOKLYN,10,2025-10-01,83
+Calefacción,C - Inmediatamente peligrosa,BRONX,11,2025-11-01,1431
+Eléctrico,A - No peligrosa,STATEN ISLAND,11,2025-11-01,25
+Plagas,A - No peligrosa,MANHATTAN,10,2025-10-01,2
+Otra,B - Peligrosa,BRONX,6,2025-06-01,1771
+Plagas,B - Peligrosa,BROOKLYN,6,2025-06-01,143
+Calefacción,C - Inmediatamente peligrosa,QUEENS,6,2025-06-01,77
+Puertas y ventanas,A - No peligrosa,BROOKLYN,6,2025-06-01,150
+Administrativa,Otra,QUEENS,6,2025-06-01,37
+Otra,Otra,BRONX,6,2025-06-01,16
+Puertas y ventanas,A - No peligrosa,STATEN ISLAND,6,2025-06-01,1
+Plagas,C - Inmediatamente peligrosa,MANHATTAN,12,2025-12-01,755
+Calefacción,C - Inmediatamente peligrosa,MANHATTAN,12,2025-12-01,1258
+Otra,B - Peligrosa,QUEENS,12,2025-12-01,354
+Calefacción,A - No peligrosa,MANHATTAN,12,2025-12-01,21
+Pintura y yeso,B - Peligrosa,BROOKLYN,7,2025-07-01,1457
+Plomería y agua,B - Peligrosa,QUEENS,7,2025-07-01,458
+Calefacción,C - Inmediatamente peligrosa,MANHATTAN,7,2025-07-01,115
+Pintura con plomo,B - Peligrosa,QUEENS,7,2025-07-01,50
+Pintura y yeso,B - Peligrosa,BRONX,8,2025-08-01,2150
+Moho,A - No peligrosa,BROOKLYN,8,2025-08-01,459
+Otra,C - Inmediatamente peligrosa,MANHATTAN,8,2025-08-01,319
+Plagas,B - Peligrosa,MANHATTAN,8,2025-08-01,90
+Eléctrico,C - Inmediatamente peligrosa,BRONX,8,2025-08-01,79
+Seguridad contra incendios,A - No peligrosa,MANHATTAN,8,2025-08-01,186
+Puertas y ventanas,B - Peligrosa,QUEENS,9,2025-09-01,430
+Plomería y agua,A - No peligrosa,STATEN ISLAND,9,2025-09-01,31
+Moho,C - Inmediatamente peligrosa,STATEN ISLAND,7,2025-07-01,10
+Plagas,C - Inmediatamente peligrosa,BROOKLYN,3,2025-03-01,1317
+Administrativa,A - No peligrosa,BRONX,3,2025-03-01,229
+Moho,C - Inmediatamente peligrosa,QUEENS,3,2025-03-01,23
+Otra,A - No peligrosa,MANHATTAN,3,2025-03-01,126
+Moho,C - Inmediatamente peligrosa,BROOKLYN,3,2025-03-01,86
+Moho,B - Peligrosa,BROOKLYN,4,2025-04-01,376
+Puertas y ventanas,C - Inmediatamente peligrosa,QUEENS,5,2025-05-01,968
+Pintura con plomo,C - Inmediatamente peligrosa,BROOKLYN,5,2025-05-01,484
+Moho,B - Peligrosa,STATEN ISLAND,4,2025-04-01,26
+Otra,Otra,STATEN ISLAND,5,2025-05-01,1
+Calefacción,C - Inmediatamente peligrosa,BROOKLYN,1,2025-01-01,2037
+Plagas,C - Inmediatamente peligrosa,BROOKLYN,1,2025-01-01,1733
+Calefacción,A - No peligrosa,BRONX,1,2025-01-01,96
+Administrativa,B - Peligrosa,BRONX,1,2025-01-01,31
+Plomería y agua,B - Peligrosa,QUEENS,2,2025-02-01,527
+Calefacción,B - Peligrosa,BROOKLYN,2,2025-02-01,126
+Pintura y yeso,C - Inmediatamente peligrosa,STATEN ISLAND,1,2025-01-01,9
+Moho,A - No peligrosa,BROOKLYN,10,2025-10-01,458
+Otra,C - Inmediatamente peligrosa,QUEENS,10,2025-10-01,124
+Puertas y ventanas,B - Peligrosa,BROOKLYN,11,2025-11-01,1044
+Moho,A - No peligrosa,QUEENS,11,2025-11-01,180
+Pintura y yeso,A - No peligrosa,STATEN ISLAND,10,2025-10-01,68
+Pintura y yeso,A - No peligrosa,STATEN ISLAND,6,2025-06-01,69
+Otra,A - No peligrosa,QUEENS,6,2025-06-01,231
+Pintura con plomo,B - Peligrosa,QUEENS,6,2025-06-01,38
+Administrativa,A - No peligrosa,STATEN ISLAND,6,2025-06-01,14
+Seguridad contra incendios,A - No peligrosa,STATEN ISLAND,6,2025-06-01,18
+Moho,C - Inmediatamente peligrosa,BROOKLYN,6,2025-06-01,66
+Puertas y ventanas,Otra,BROOKLYN,7,2025-07-01,2
+Puertas y ventanas,C - Inmediatamente peligrosa,BROOKLYN,12,2025-12-01,2232
+Seguridad contra incendios,B - Peligrosa,BRONX,12,2025-12-01,2285
+Calefacción,C - Inmediatamente peligrosa,BRONX,12,2025-12-01,2239
+Otra,B - Peligrosa,STATEN ISLAND,12,2025-12-01,163
+Moho,C - Inmediatamente peligrosa,QUEENS,12,2025-12-01,32
+Pintura y yeso,C - Inmediatamente peligrosa,BRONX,12,2025-12-01,172
+Seguridad contra incendios,A - No peligrosa,MANHATTAN,12,2025-12-01,46
+Otra,C - Inmediatamente peligrosa,STATEN ISLAND,12,2025-12-01,18
+Seguridad contra incendios,B - Peligrosa,MANHATTAN,7,2025-07-01,1106
+Puertas y ventanas,A - No peligrosa,QUEENS,7,2025-07-01,93
+Moho,B - Peligrosa,STATEN ISLAND,7,2025-07-01,41
+Moho,A - No peligrosa,MANHATTAN,8,2025-08-01,396
+Administrativa,A - No peligrosa,MANHATTAN,9,2025-09-01,144
+Pintura y yeso,A - No peligrosa,BRONX,9,2025-09-01,1782
+Pintura con plomo,B - Peligrosa,BRONX,9,2025-09-01,56
+Seguridad contra incendios,B - Peligrosa,STATEN ISLAND,9,2025-09-01,96
+Eléctrico,A - No peligrosa,STATEN ISLAND,8,2025-08-01,24
+Pintura y yeso,B - Peligrosa,MANHATTAN,3,2025-03-01,756
+Pintura y yeso,B - Peligrosa,STATEN ISLAND,3,2025-03-01,109
+Calefacción,C - Inmediatamente peligrosa,MANHATTAN,3,2025-03-01,462
+Calefacción,C - Inmediatamente peligrosa,BRONX,4,2025-04-01,561
+Seguridad contra incendios,A - No peligrosa,STATEN ISLAND,5,2025-05-01,18
+Seguridad contra incendios,A - No peligrosa,BRONX,5,2025-05-01,275
+Moho,C - Inmediatamente peligrosa,QUEENS,5,2025-05-01,36
+Eléctrico,A - No peligrosa,QUEENS,4,2025-04-01,31
+Eléctrico,A - No peligrosa,QUEENS,5,2025-05-01,27
+Administrativa,Otra,STATEN ISLAND,5,2025-05-01,8
+Administrativa,B - Peligrosa,BRONX,4,2025-04-01,19
+Otra,B - Peligrosa,MANHATTAN,1,2025-01-01,573
+Administrativa,A - No peligrosa,BRONX,1,2025-01-01,263
+Otra,B - Peligrosa,BROOKLYN,2,2025-02-01,1340
+Pintura y yeso,C - Inmediatamente peligrosa,BROOKLYN,2,2025-02-01,188
+Moho,C - Inmediatamente peligrosa,BROOKLYN,2,2025-02-01,67
+Eléctrico,B - Peligrosa,STATEN ISLAND,2,2025-02-01,31
+Seguridad contra incendios,B - Peligrosa,BROOKLYN,10,2025-10-01,2593
+Otra,B - Peligrosa,QUEENS,10,2025-10-01,481
+Moho,A - No peligrosa,QUEENS,10,2025-10-01,163
+Pintura y yeso,A - No peligrosa,MANHATTAN,10,2025-10-01,737
+Pintura con plomo,C - Inmediatamente peligrosa,MANHATTAN,10,2025-10-01,296
+Puertas y ventanas,B - Peligrosa,MANHATTAN,11,2025-11-01,495
+Otra,Otra,MANHATTAN,10,2025-10-01,11
+Puertas y ventanas,B - Peligrosa,MANHATTAN,6,2025-06-01,580
+Moho,A - No peligrosa,BROOKLYN,6,2025-06-01,362
+Plomería y agua,B - Peligrosa,STATEN ISLAND,6,2025-06-01,119
+Otra,B - Peligrosa,MANHATTAN,12,2025-12-01,602
+Eléctrico,C - Inmediatamente peligrosa,BRONX,12,2025-12-01,104
+Pintura y yeso,B - Peligrosa,QUEENS,12,2025-12-01,375
+Pintura con plomo,C - Inmediatamente peligrosa,MANHATTAN,12,2025-12-01,233
+Plomería y agua,C - Inmediatamente peligrosa,STATEN ISLAND,7,2025-07-01,44
+Eléctrico,A - No peligrosa,MANHATTAN,7,2025-07-01,31
+Eléctrico,A - No peligrosa,BRONX,7,2025-07-01,97
+Pintura con plomo,B - Peligrosa,MANHATTAN,7,2025-07-01,7
+Plagas,C - Inmediatamente peligrosa,STATEN ISLAND,8,2025-08-01,175
+Pintura y yeso,C - Inmediatamente peligrosa,QUEENS,8,2025-08-01,65
+Puertas y ventanas,A - No peligrosa,STATEN ISLAND,8,2025-08-01,16
+Plagas,B - Peligrosa,BROOKLYN,8,2025-08-01,159
+Calefacción,A - No peligrosa,QUEENS,8,2025-08-01,33
+Seguridad contra incendios,A - No peligrosa,BRONX,9,2025-09-01,291
+Otra,C - Inmediatamente peligrosa,BRONX,9,2025-09-01,607
+Plagas,A - No peligrosa,MANHATTAN,9,2025-09-01,1
+Eléctrico,Otra,BRONX,9,2025-09-01,1
+Calefacción,C - Inmediatamente peligrosa,BROOKLYN,3,2025-03-01,641
+Eléctrico,C - Inmediatamente peligrosa,BROOKLYN,3,2025-03-01,123
+Plomería y agua,B - Peligrosa,QUEENS,3,2025-03-01,647
+Seguridad contra incendios,A - No peligrosa,MANHATTAN,3,2025-03-01,64
+Plomería y agua,A - No peligrosa,QUEENS,3,2025-03-01,131
+Pintura con plomo,B - Peligrosa,BRONX,3,2025-03-01,71
+Otra,B - Peligrosa,BROOKLYN,4,2025-04-01,1734
+Plagas,C - Inmediatamente peligrosa,QUEENS,4,2025-04-01,402
+Plagas,B - Peligrosa,QUEENS,4,2025-04-01,113
+Eléctrico,C - Inmediatamente peligrosa,QUEENS,4,2025-04-01,34
+Eléctrico,A - No peligrosa,BROOKLYN,4,2025-04-01,83
+Calefacción,B - Peligrosa,BROOKLYN,4,2025-04-01,83
+Puertas y ventanas,C - Inmediatamente peligrosa,STATEN ISLAND,4,2025-04-01,93
+Otra,C - Inmediatamente peligrosa,QUEENS,4,2025-04-01,109
+Otra,C - Inmediatamente peligrosa,BRONX,5,2025-05-01,477
+Calefacción,B - Peligrosa,BRONX,5,2025-05-01,96
+Plagas,B - Peligrosa,BROOKLYN,5,2025-05-01,161
+Moho,C - Inmediatamente peligrosa,BRONX,5,2025-05-01,120
+Seguridad contra incendios,A - No peligrosa,QUEENS,3,2025-03-01,127
+Administrativa,Otra,STATEN ISLAND,4,2025-04-01,7
+Seguridad contra incendios,C - Inmediatamente peligrosa,BRONX,1,2025-01-01,615
+Seguridad contra incendios,B - Peligrosa,STATEN ISLAND,1,2025-01-01,175
+Pintura y yeso,C - Inmediatamente peligrosa,MANHATTAN,1,2025-01-01,98
+Otra,Otra,BRONX,1,2025-01-01,127
+Eléctrico,B - Peligrosa,QUEENS,2,2025-02-01,103
+Seguridad contra incendios,A - No peligrosa,BRONX,2,2025-02-01,234
+Otra,C - Inmediatamente peligrosa,STATEN ISLAND,2,2025-02-01,25
+Pintura con plomo,B - Peligrosa,BRONX,2,2025-02-01,30
+Administrativa,A - No peligrosa,BRONX,10,2025-10-01,258
+Puertas y ventanas,A - No peligrosa,QUEENS,10,2025-10-01,88
+Otra,A - No peligrosa,STATEN ISLAND,10,2025-10-01,22
+Moho,B - Peligrosa,QUEENS,11,2025-11-01,186
+Seguridad contra incendios,C - Inmediatamente peligrosa,STATEN ISLAND,11,2025-11-01,23
+Moho,A - No peligrosa,QUEENS,6,2025-06-01,182
+Otra,C - Inmediatamente peligrosa,BRONX,6,2025-06-01,402
+Puertas y ventanas,C - Inmediatamente peligrosa,MANHATTAN,12,2025-12-01,1075
+Puertas y ventanas,A - No peligrosa,QUEENS,12,2025-12-01,85
+Seguridad contra incendios,C - Inmediatamente peligrosa,BRONX,12,2025-12-01,548
+Otra,Otra,MANHATTAN,12,2025-12-01,50
+Administrativa,Otra,QUEENS,12,2025-12-01,88
+Pintura y yeso,B - Peligrosa,STATEN ISLAND,12,2025-12-01,132
+Plomería y agua,C - Inmediatamente peligrosa,STATEN ISLAND,12,2025-12-01,97
+Plomería y agua,B - Peligrosa,BRONX,7,2025-07-01,2712
+Pintura y yeso,A - No peligrosa,BROOKLYN,7,2025-07-01,1525
+Moho,B - Peligrosa,BROOKLYN,7,2025-07-01,505
+Otra,B - Peligrosa,BRONX,8,2025-08-01,2380
+Seguridad contra incendios,C - Inmediatamente peligrosa,BROOKLYN,8,2025-08-01,420
+Administrativa,Otra,BROOKLYN,8,2025-08-01,28
+Pintura y yeso,B - Peligrosa,MANHATTAN,9,2025-09-01,1087
+Moho,C - Inmediatamente peligrosa,BROOKLYN,9,2025-09-01,53
+Plomería y agua,C - Inmediatamente peligrosa,BRONX,9,2025-09-01,712
+Administrativa,B - Peligrosa,BRONX,9,2025-09-01,22
+Otra,A - No peligrosa,STATEN ISLAND,7,2025-07-01,38
+Puertas y ventanas,C - Inmediatamente peligrosa,STATEN ISLAND,8,2025-08-01,85
+Plagas,C - Inmediatamente peligrosa,BRONX,3,2025-03-01,2413
+Seguridad contra incendios,A - No peligrosa,BRONX,3,2025-03-01,287
+Pintura y yeso,A - No peligrosa,QUEENS,3,2025-03-01,471
+Pintura y yeso,B - Peligrosa,QUEENS,3,2025-03-01,568
+Puertas y ventanas,C - Inmediatamente peligrosa,MANHATTAN,4,2025-04-01,1137
+Administrativa,A - No peligrosa,BRONX,4,2025-04-01,235
+Puertas y ventanas,B - Peligrosa,STATEN ISLAND,4,2025-04-01,84
+Seguridad contra incendios,A - No peligrosa,QUEENS,5,2025-05-01,203
+Calefacción,C - Inmediatamente peligrosa,BRONX,5,2025-05-01,365
+Moho,B - Peligrosa,MANHATTAN,5,2025-05-01,240
+Moho,C - Inmediatamente peligrosa,BROOKLYN,5,2025-05-01,65
+Administrativa,A - No peligrosa,STATEN ISLAND,5,2025-05-01,11
+Seguridad contra incendios,A - No peligrosa,STATEN ISLAND,3,2025-03-01,4
+Seguridad contra incendios,A - No peligrosa,BROOKLYN,1,2025-01-01,246
+Pintura y yeso,C - Inmediatamente peligrosa,BRONX,1,2025-01-01,310
+Eléctrico,A - No peligrosa,BRONX,1,2025-01-01,99
+Calefacción,A - No peligrosa,QUEENS,2,2025-02-01,36
+Moho,A - No peligrosa,QUEENS,2,2025-02-01,131
+Administrativa,Otra,BRONX,2,2025-02-01,59
+Otra,Otra,MANHATTAN,2,2025-02-01,50
+Otra,Otra,QUEENS,3,2025-03-01,3
+Plagas,B - Peligrosa,BRONX,10,2025-10-01,143
+Calefacción,C - Inmediatamente peligrosa,BRONX,10,2025-10-01,636
+Eléctrico,C - Inmediatamente peligrosa,BROOKLYN,10,2025-10-01,122
+Puertas y ventanas,B - Peligrosa,STATEN ISLAND,10,2025-10-01,89
+Administrativa,B - Peligrosa,BRONX,10,2025-10-01,28
+Otra,B - Peligrosa,BROOKLYN,11,2025-11-01,1743
+Plomería y agua,A - No peligrosa,QUEENS,11,2025-11-01,137
+Puertas y ventanas,C - Inmediatamente peligrosa,STATEN ISLAND,11,2025-11-01,79
+Calefacción,C - Inmediatamente peligrosa,STATEN ISLAND,11,2025-11-01,32
+Calefacción,A - No peligrosa,MANHATTAN,11,2025-11-01,44
+Eléctrico,A - No peligrosa,BROOKLYN,11,2025-11-01,49
+Puertas y ventanas,A - No peligrosa,QUEENS,6,2025-06-01,92
+Otra,Otra,MANHATTAN,6,2025-06-01,21
+Pintura con plomo,B - Peligrosa,MANHATTAN,6,2025-06-01,35
+Puertas y ventanas,A - No peligrosa,BRONX,12,2025-12-01,124
+Administrativa,A - No peligrosa,QUEENS,12,2025-12-01,94
+Eléctrico,C - Inmediatamente peligrosa,BROOKLYN,12,2025-12-01,96
+Seguridad contra incendios,A - No peligrosa,STATEN ISLAND,12,2025-12-01,13
+Otra,B - Peligrosa,BRONX,7,2025-07-01,2133
+Puertas y ventanas,B - Peligrosa,BROOKLYN,7,2025-07-01,1120
+Pintura y yeso,A - No peligrosa,QUEENS,7,2025-07-01,510
+Eléctrico,B - Peligrosa,QUEENS,7,2025-07-01,119
+Plomería y agua,A - No peligrosa,MANHATTAN,7,2025-07-01,158
+Pintura con plomo,C - Inmediatamente peligrosa,BRONX,7,2025-07-01,692
+Calefacción,C - Inmediatamente peligrosa,QUEENS,7,2025-07-01,69
+Calefacción,A - No peligrosa,BROOKLYN,8,2025-08-01,92
+Plagas,B - Peligrosa,BRONX,8,2025-08-01,179
+Otra,B - Peligrosa,QUEENS,8,2025-08-01,412
+Plomería y agua,A - No peligrosa,MANHATTAN,8,2025-08-01,260
+Seguridad contra incendios,B - Peligrosa,STATEN ISLAND,8,2025-08-01,165
+Pintura y yeso,A - No peligrosa,STATEN ISLAND,8,2025-08-01,86
+Otra,A - No peligrosa,BROOKLYN,9,2025-09-01,457
+Otra,A - No peligrosa,BRONX,9,2025-09-01,597
+Pintura con plomo,C - Inmediatamente peligrosa,QUEENS,9,2025-09-01,231
+Calefacción,A - No peligrosa,MANHATTAN,9,2025-09-01,30
+Moho,C - Inmediatamente peligrosa,MANHATTAN,8,2025-08-01,64
+Calefacción,A - No peligrosa,MANHATTAN,7,2025-07-01,39
+Seguridad contra incendios,C - Inmediatamente peligrosa,STATEN ISLAND,9,2025-09-01,25
+Pintura y yeso,B - Peligrosa,BROOKLYN,3,2025-03-01,1549
+Seguridad contra incendios,B - Peligrosa,BROOKLYN,3,2025-03-01,2073
+Pintura con plomo,C - Inmediatamente peligrosa,QUEENS,3,2025-03-01,157
+Otra,C - Inmediatamente peligrosa,MANHATTAN,4,2025-04-01,203
+Administrativa,A - No peligrosa,MANHATTAN,4,2025-04-01,84
+Administrativa,A - No peligrosa,BRONX,5,2025-05-01,221
+Seguridad contra incendios,C - Inmediatamente peligrosa,BRONX,5,2025-05-01,551
+Otra,A - No peligrosa,BROOKLYN,5,2025-05-01,424
+Puertas y ventanas,B - Peligrosa,STATEN ISLAND,5,2025-05-01,74
+Otra,A - No peligrosa,STATEN ISLAND,5,2025-05-01,24
+Pintura y yeso,B - Peligrosa,BRONX,1,2025-01-01,1858
+Plagas,B - Peligrosa,BROOKLYN,1,2025-01-01,127
+Moho,A - No peligrosa,MANHATTAN,1,2025-01-01,182
+Moho,A - No peligrosa,QUEENS,1,2025-01-01,185
+Plomería y agua,B - Peligrosa,MANHATTAN,2,2025-02-01,741
+Pintura y yeso,A - No peligrosa,BRONX,2,2025-02-01,1603
+Eléctrico,A - No peligrosa,QUEENS,2,2025-02-01,15
+Seguridad contra incendios,C - Inmediatamente peligrosa,STATEN ISLAND,2,2025-02-01,36
+Plagas,A - No peligrosa,BRONX,2,2025-02-01,20
+Seguridad contra incendios,A - No peligrosa,STATEN ISLAND,1,2025-01-01,13
+Plagas,B - Peligrosa,STATEN ISLAND,10,2025-10-01,77
+Calefacción,C - Inmediatamente peligrosa,QUEENS,10,2025-10-01,176
+Plagas,C - Inmediatamente peligrosa,STATEN ISLAND,10,2025-10-01,69
+Plagas,B - Peligrosa,QUEENS,10,2025-10-01,139
+Calefacción,A - No peligrosa,MANHATTAN,10,2025-10-01,40
+Administrativa,B - Peligrosa,BROOKLYN,10,2025-10-01,26
+Calefacción,B - Peligrosa,MANHATTAN,11,2025-11-01,88
+Puertas y ventanas,C - Inmediatamente peligrosa,MANHATTAN,11,2025-11-01,1161
+Otra,A - No peligrosa,QUEENS,11,2025-11-01,165
+Calefacción,A - No peligrosa,QUEENS,10,2025-10-01,28
+Pintura y yeso,B - Peligrosa,QUEENS,6,2025-06-01,463
+Otra,B - Peligrosa,STATEN ISLAND,6,2025-06-01,115
+Puertas y ventanas,Otra,MANHATTAN,12,2025-12-01,2
+Otra,B - Peligrosa,BROOKLYN,7,2025-07-01,1782
+Otra,C - Inmediatamente peligrosa,BRONX,7,2025-07-01,499
+Otra,C - Inmediatamente peligrosa,QUEENS,7,2025-07-01,107
+Puertas y ventanas,A - No peligrosa,BROOKLYN,7,2025-07-01,157
+Pintura y yeso,A - No peligrosa,BRONX,8,2025-08-01,1950
+Plomería y agua,C - Inmediatamente peligrosa,STATEN ISLAND,8,2025-08-01,58
+Eléctrico,B - Peligrosa,BROOKLYN,8,2025-08-01,471
+Calefacción,C - Inmediatamente peligrosa,QUEENS,8,2025-08-01,83
+Pintura y yeso,B - Peligrosa,QUEENS,9,2025-09-01,526
+Pintura con plomo,B - Peligrosa,MANHATTAN,9,2025-09-01,47
+Pintura con plomo,B - Peligrosa,QUEENS,9,2025-09-01,41
+Eléctrico,C - Inmediatamente peligrosa,STATEN ISLAND,9,2025-09-01,9
+Calefacción,B - Peligrosa,QUEENS,8,2025-08-01,35
+Otra,C - Inmediatamente peligrosa,BRONX,3,2025-03-01,636
+Otra,A - No peligrosa,BROOKLYN,3,2025-03-01,288
+Moho,B - Peligrosa,BRONX,3,2025-03-01,679
+Moho,B - Peligrosa,BROOKLYN,3,2025-03-01,381
+Moho,B - Peligrosa,QUEENS,3,2025-03-01,155
+Administrativa,A - No peligrosa,MANHATTAN,3,2025-03-01,60
+Administrativa,B - Peligrosa,BRONX,3,2025-03-01,23
+Plagas,C - Inmediatamente peligrosa,BROOKLYN,4,2025-04-01,1526
+Pintura y yeso,A - No peligrosa,STATEN ISLAND,4,2025-04-01,80
+Pintura y yeso,C - Inmediatamente peligrosa,STATEN ISLAND,3,2025-03-01,11
+Administrativa,Otra,QUEENS,3,2025-03-01,79
+Moho,C - Inmediatamente peligrosa,QUEENS,1,2025-01-01,32
+Moho,A - No peligrosa,STATEN ISLAND,1,2025-01-01,33
+Moho,C - Inmediatamente peligrosa,BROOKLYN,1,2025-01-01,98
+Eléctrico,C - Inmediatamente peligrosa,BRONX,2,2025-02-01,108
+Puertas y ventanas,A - No peligrosa,STATEN ISLAND,2,2025-02-01,14
+Puertas y ventanas,Otra,BROOKLYN,1,2025-01-01,1
+Calefacción,Otra,BROOKLYN,1,2025-01-01,1
+Plomería y agua,C - Inmediatamente peligrosa,BRONX,10,2025-10-01,1118
+Plagas,C - Inmediatamente peligrosa,BROOKLYN,11,2025-11-01,1614
+Calefacción,C - Inmediatamente peligrosa,BROOKLYN,11,2025-11-01,1155
+Otra,C - Inmediatamente peligrosa,MANHATTAN,11,2025-11-01,219
+Puertas y ventanas,A - No peligrosa,BROOKLYN,11,2025-11-01,114
+Puertas y ventanas,B - Peligrosa,STATEN ISLAND,11,2025-11-01,89
+Moho,A - No peligrosa,STATEN ISLAND,11,2025-11-01,24
+Administrativa,A - No peligrosa,BRONX,6,2025-06-01,175
+Plagas,B - Peligrosa,STATEN ISLAND,6,2025-06-01,54
+Puertas y ventanas,C - Inmediatamente peligrosa,STATEN ISLAND,6,2025-06-01,111
+Plomería y agua,B - Peligrosa,QUEENS,6,2025-06-01,616
+Calefacción,C - Inmediatamente peligrosa,MANHATTAN,6,2025-06-01,187
+Pintura y yeso,B - Peligrosa,MANHATTAN,12,2025-12-01,724
+Seguridad contra incendios,A - No peligrosa,BROOKLYN,12,2025-12-01,192
+Administrativa,A - No peligrosa,STATEN ISLAND,12,2025-12-01,17
+Administrativa,A - No peligrosa,MANHATTAN,12,2025-12-01,39
+Administrativa,B - Peligrosa,BRONX,12,2025-12-01,22
+Calefacción,A - No peligrosa,BRONX,7,2025-07-01,66
+Plagas,B - Peligrosa,QUEENS,7,2025-07-01,108
+Moho,A - No peligrosa,STATEN ISLAND,7,2025-07-01,32
+Otra,B - Peligrosa,BROOKLYN,8,2025-08-01,1523
+Puertas y ventanas,B - Peligrosa,BROOKLYN,8,2025-08-01,883
+Moho,B - Peligrosa,BRONX,8,2025-08-01,581
+Pintura y yeso,B - Peligrosa,BROOKLYN,8,2025-08-01,1473
+Pintura con plomo,B - Peligrosa,BROOKLYN,8,2025-08-01,121
+Plomería y agua,B - Peligrosa,MANHATTAN,9,2025-09-01,1221
+Otra,B - Peligrosa,STATEN ISLAND,9,2025-09-01,129
+Administrativa,Otra,BROOKLYN,7,2025-07-01,38
+Pintura con plomo,B - Peligrosa,BROOKLYN,3,2025-03-01,84
+Seguridad contra incendios,B - Peligrosa,BROOKLYN,5,2025-05-01,2010
+Moho,B - Peligrosa,BROOKLYN,5,2025-05-01,366
+Calefacción,C - Inmediatamente peligrosa,STATEN ISLAND,3,2025-03-01,27
+Otra,C - Inmediatamente peligrosa,STATEN ISLAND,5,2025-05-01,9
+Pintura y yeso,A - No peligrosa,QUEENS,1,2025-01-01,596
+Otra,C - Inmediatamente peligrosa,BRONX,1,2025-01-01,533
+Plagas,C - Inmediatamente peligrosa,QUEENS,2,2025-02-01,295
+Calefacción,B - Peligrosa,BRONX,2,2025-02-01,169
+Administrativa,B - Peligrosa,QUEENS,2,2025-02-01,21
+Pintura y yeso,A - No peligrosa,BRONX,10,2025-10-01,2072
+Seguridad contra incendios,B - Peligrosa,QUEENS,10,2025-10-01,937
+Plagas,C - Inmediatamente peligrosa,QUEENS,10,2025-10-01,504
+Seguridad contra incendios,C - Inmediatamente peligrosa,QUEENS,10,2025-10-01,305
+Eléctrico,A - No peligrosa,BROOKLYN,10,2025-10-01,102
+Pintura y yeso,C - Inmediatamente peligrosa,BROOKLYN,10,2025-10-01,181
+Administrativa,A - No peligrosa,MANHATTAN,10,2025-10-01,69
+Plomería y agua,C - Inmediatamente peligrosa,BROOKLYN,11,2025-11-01,1380
+Seguridad contra incendios,C - Inmediatamente peligrosa,BRONX,11,2025-11-01,603
+Plagas,C - Inmediatamente peligrosa,QUEENS,11,2025-11-01,476
+Plagas,C - Inmediatamente peligrosa,STATEN ISLAND,11,2025-11-01,62
+Eléctrico,A - No peligrosa,BRONX,11,2025-11-01,57
+Calefacción,C - Inmediatamente peligrosa,BRONX,6,2025-06-01,226
+Puertas y ventanas,C - Inmediatamente peligrosa,BROOKLYN,6,2025-06-01,1695
+Administrativa,A - No peligrosa,MANHATTAN,6,2025-06-01,104
+Eléctrico,C - Inmediatamente peligrosa,BRONX,6,2025-06-01,107
+Pintura con plomo,C - Inmediatamente peligrosa,BRONX,12,2025-12-01,710
+Pintura con plomo,C - Inmediatamente peligrosa,BROOKLYN,12,2025-12-01,588
+Administrativa,Otra,MANHATTAN,12,2025-12-01,10
+Puertas y ventanas,B - Peligrosa,QUEENS,7,2025-07-01,309
+Eléctrico,B - Peligrosa,BROOKLYN,7,2025-07-01,529
+Plomería y agua,A - No peligrosa,BRONX,7,2025-07-01,485
+Plagas,B - Peligrosa,MANHATTAN,7,2025-07-01,54
+Eléctrico,C - Inmediatamente peligrosa,BRONX,7,2025-07-01,88
+Moho,C - Inmediatamente peligrosa,QUEENS,7,2025-07-01,26
+Puertas y ventanas,C - Inmediatamente peligrosa,QUEENS,8,2025-08-01,746
+Puertas y ventanas,C - Inmediatamente peligrosa,BROOKLYN,9,2025-09-01,1769
+Administrativa,B - Peligrosa,BROOKLYN,9,2025-09-01,21
+Calefacción,A - No peligrosa,QUEENS,7,2025-07-01,18
+Plomería y agua,C - Inmediatamente peligrosa,BROOKLYN,3,2025-03-01,1043
+Administrativa,Otra,BRONX,3,2025-03-01,55
+Calefacción,C - Inmediatamente peligrosa,MANHATTAN,4,2025-04-01,371
+Pintura con plomo,B - Peligrosa,BRONX,4,2025-04-01,66
+Pintura con plomo,C - Inmediatamente peligrosa,QUEENS,4,2025-04-01,259
+Pintura y yeso,B - Peligrosa,STATEN ISLAND,4,2025-04-01,82
+Plomería y agua,B - Peligrosa,QUEENS,5,2025-05-01,679
+Administrativa,Otra,BRONX,5,2025-05-01,24
+Calefacción,B - Peligrosa,BROOKLYN,5,2025-05-01,79
+Administrativa,Otra,BROOKLYN,5,2025-05-01,44
+Otra,Otra,BROOKLYN,5,2025-05-01,50
+Calefacción,B - Peligrosa,QUEENS,3,2025-03-01,32
+Pintura y yeso,C - Inmediatamente peligrosa,STATEN ISLAND,5,2025-05-01,15
+Administrativa,Otra,STATEN ISLAND,3,2025-03-01,6
+Administrativa,A - No peligrosa,BROOKLYN,1,2025-01-01,220
+Puertas y ventanas,B - Peligrosa,STATEN ISLAND,1,2025-01-01,72
+Calefacción,A - No peligrosa,MANHATTAN,1,2025-01-01,20
+Pintura y yeso,B - Peligrosa,STATEN ISLAND,1,2025-01-01,89
+Otra,C - Inmediatamente peligrosa,QUEENS,1,2025-01-01,108
+Otra,C - Inmediatamente peligrosa,BROOKLYN,2,2025-02-01,342
+Eléctrico,B - Peligrosa,MANHATTAN,2,2025-02-01,185
+Moho,C - Inmediatamente peligrosa,QUEENS,2,2025-02-01,20
+Moho,B - Peligrosa,BROOKLYN,2,2025-02-01,348
+Otra,Otra,QUEENS,1,2025-01-01,14
+Otra,A - No peligrosa,STATEN ISLAND,2,2025-02-01,8
+Calefacción,B - Peligrosa,BROOKLYN,10,2025-10-01,105
+Plagas,B - Peligrosa,MANHATTAN,10,2025-10-01,35
+Eléctrico,C - Inmediatamente peligrosa,QUEENS,11,2025-11-01,33
+Pintura con plomo,B - Peligrosa,BRONX,11,2025-11-01,52
+Pintura y yeso,A - No peligrosa,BROOKLYN,6,2025-06-01,1399
+Pintura y yeso,C - Inmediatamente peligrosa,BRONX,6,2025-06-01,224
+Eléctrico,A - No peligrosa,BRONX,6,2025-06-01,87
+Calefacción,B - Peligrosa,BRONX,12,2025-12-01,154
+Pintura con plomo,C - Inmediatamente peligrosa,BROOKLYN,7,2025-07-01,580
+Pintura y yeso,A - No peligrosa,BROOKLYN,8,2025-08-01,1398
+Moho,A - No peligrosa,BRONX,8,2025-08-01,554
+Eléctrico,C - Inmediatamente peligrosa,BROOKLYN,8,2025-08-01,74
+Administrativa,A - No peligrosa,BROOKLYN,9,2025-09-01,280
+Pintura y yeso,A - No peligrosa,STATEN ISLAND,9,2025-09-01,66
+Puertas y ventanas,A - No peligrosa,STATEN ISLAND,9,2025-09-01,35
+Otra,Otra,BRONX,7,2025-07-01,8
+Plomería y agua,B - Peligrosa,BROOKLYN,3,2025-03-01,1577
+Puertas y ventanas,B - Peligrosa,QUEENS,3,2025-03-01,435
+Pintura y yeso,B - Peligrosa,QUEENS,4,2025-04-01,561
+Plomería y agua,B - Peligrosa,BRONX,4,2025-04-01,2664
+Puertas y ventanas,B - Peligrosa,BROOKLYN,5,2025-05-01,1026
+Otra,C - Inmediatamente peligrosa,BROOKLYN,5,2025-05-01,268
+Calefacción,C - Inmediatamente peligrosa,QUEENS,5,2025-05-01,127
+Puertas y ventanas,C - Inmediatamente peligrosa,MANHATTAN,5,2025-05-01,876
+Administrativa,B - Peligrosa,BROOKLYN,5,2025-05-01,12
+Puertas y ventanas,B - Peligrosa,MANHATTAN,1,2025-01-01,416
+Plomería y agua,C - Inmediatamente peligrosa,STATEN ISLAND,1,2025-01-01,116
+Puertas y ventanas,C - Inmediatamente peligrosa,QUEENS,2,2025-02-01,842
+Pintura y yeso,C - Inmediatamente peligrosa,BRONX,2,2025-02-01,203
+Eléctrico,A - No peligrosa,STATEN ISLAND,1,2025-01-01,1
+Seguridad contra incendios,C - Inmediatamente peligrosa,MANHATTAN,10,2025-10-01,360
+Otra,C - Inmediatamente peligrosa,BRONX,10,2025-10-01,562
+Seguridad contra incendios,B - Peligrosa,BRONX,11,2025-11-01,2168
+Plagas,C - Inmediatamente peligrosa,BRONX,11,2025-11-01,1850
+Seguridad contra incendios,C - Inmediatamente peligrosa,MANHATTAN,11,2025-11-01,281
+Calefacción,C - Inmediatamente peligrosa,STATEN ISLAND,10,2025-10-01,11
+Eléctrico,C - Inmediatamente peligrosa,MANHATTAN,11,2025-11-01,34
+Puertas y ventanas,B - Peligrosa,STATEN ISLAND,6,2025-06-01,54
+Seguridad contra incendios,C - Inmediatamente peligrosa,BROOKLYN,6,2025-06-01,516
+Eléctrico,C - Inmediatamente peligrosa,MANHATTAN,6,2025-06-01,46
+Pintura y yeso,C - Inmediatamente peligrosa,QUEENS,6,2025-06-01,59
+Pintura y yeso,B - Peligrosa,BROOKLYN,12,2025-12-01,1645
+Otra,A - No peligrosa,STATEN ISLAND,12,2025-12-01,19
+Otra,A - No peligrosa,MANHATTAN,12,2025-12-01,171
+Plagas,B - Peligrosa,BRONX,12,2025-12-01,75
+Pintura con plomo,B - Peligrosa,BRONX,12,2025-12-01,58
+Calefacción,B - Peligrosa,STATEN ISLAND,12,2025-12-01,17
+Administrativa,Otra,STATEN ISLAND,12,2025-12-01,15
+Eléctrico,C - Inmediatamente peligrosa,STATEN ISLAND,12,2025-12-01,4
+Calefacción,A - No peligrosa,STATEN ISLAND,12,2025-12-01,5
+Seguridad contra incendios,C - Inmediatamente peligrosa,BRONX,7,2025-07-01,635
+Plagas,C - Inmediatamente peligrosa,BRONX,7,2025-07-01,2318
+Pintura y yeso,B - Peligrosa,MANHATTAN,7,2025-07-01,940
+Seguridad contra incendios,C - Inmediatamente peligrosa,QUEENS,7,2025-07-01,221
+Seguridad contra incendios,A - No peligrosa,QUEENS,7,2025-07-01,135
+Pintura y yeso,B - Peligrosa,MANHATTAN,8,2025-08-01,1600
+Plomería y agua,B - Peligrosa,STATEN ISLAND,8,2025-08-01,156
+Plomería y agua,B - Peligrosa,QUEENS,9,2025-09-01,658
+Eléctrico,C - Inmediatamente peligrosa,BRONX,9,2025-09-01,139
+Plomería y agua,C - Inmediatamente peligrosa,STATEN ISLAND,9,2025-09-01,43
+Plomería y agua,C - Inmediatamente peligrosa,QUEENS,9,2025-09-01,238
+Plagas,C - Inmediatamente peligrosa,STATEN ISLAND,9,2025-09-01,57
+Calefacción,C - Inmediatamente peligrosa,STATEN ISLAND,7,2025-07-01,4
+Otra,Otra,STATEN ISLAND,8,2025-08-01,4
+Administrativa,Otra,MANHATTAN,8,2025-08-01,1
+Puertas y ventanas,C - Inmediatamente peligrosa,BROOKLYN,3,2025-03-01,1779
+Otra,B - Peligrosa,BROOKLYN,3,2025-03-01,1576
+Plomería y agua,C - Inmediatamente peligrosa,QUEENS,3,2025-03-01,328
+Plagas,B - Peligrosa,STATEN ISLAND,3,2025-03-01,32
+Plagas,C - Inmediatamente peligrosa,MANHATTAN,4,2025-04-01,731
+Plomería y agua,A - No peligrosa,BROOKLYN,4,2025-04-01,420
+Calefacción,B - Peligrosa,STATEN ISLAND,4,2025-04-01,9
+Pintura con plomo,B - Peligrosa,QUEENS,4,2025-04-01,30
+Moho,B - Peligrosa,BRONX,5,2025-05-01,635
+Eléctrico,A - No peligrosa,STATEN ISLAND,5,2025-05-01,48
+Eléctrico,C - Inmediatamente peligrosa,BRONX,5,2025-05-01,111
+Puertas y ventanas,A - No peligrosa,BROOKLYN,5,2025-05-01,143
+Calefacción,C - Inmediatamente peligrosa,STATEN ISLAND,4,2025-04-01,17
+Calefacción,A - No peligrosa,QUEENS,5,2025-05-01,28
+Pintura y yeso,C - Inmediatamente peligrosa,STATEN ISLAND,4,2025-04-01,4
+Eléctrico,C - Inmediatamente peligrosa,STATEN ISLAND,5,2025-05-01,5
+Calefacción,C - Inmediatamente peligrosa,MANHATTAN,1,2025-01-01,1346
+Moho,A - No peligrosa,BRONX,1,2025-01-01,719
+Otra,A - No peligrosa,BRONX,2,2025-02-01,373
+Pintura con plomo,B - Peligrosa,BROOKLYN,2,2025-02-01,56
+Moho,C - Inmediatamente peligrosa,STATEN ISLAND,1,2025-01-01,11
+Eléctrico,C - Inmediatamente peligrosa,STATEN ISLAND,1,2025-01-01,3
+Pintura y yeso,B - Peligrosa,MANHATTAN,10,2025-10-01,980
+Plomería y agua,B - Peligrosa,MANHATTAN,10,2025-10-01,1151
+Plomería y agua,B - Peligrosa,STATEN ISLAND,10,2025-10-01,135
+Eléctrico,C - Inmediatamente peligrosa,MANHATTAN,10,2025-10-01,45
+Puertas y ventanas,B - Peligrosa,BRONX,11,2025-11-01,1516
+Calefacción,B - Peligrosa,STATEN ISLAND,11,2025-11-01,24
+Calefacción,B - Peligrosa,QUEENS,10,2025-10-01,25
+Plomería y agua,B - Peligrosa,BRONX,6,2025-06-01,2158
+Otra,B - Peligrosa,QUEENS,6,2025-06-01,472
+Administrativa,Otra,STATEN ISLAND,6,2025-06-01,13
+Calefacción,B - Peligrosa,MANHATTAN,6,2025-06-01,45
+Eléctrico,B - Peligrosa,BROOKLYN,6,2025-06-01,407
+Otra,C - Inmediatamente peligrosa,STATEN ISLAND,6,2025-06-01,22
+Administrativa,C - Inmediatamente peligrosa,MANHATTAN,6,2025-06-01,1
+Plomería y agua,B - Peligrosa,BROOKLYN,12,2025-12-01,2042
+Plomería y agua,B - Peligrosa,MANHATTAN,12,2025-12-01,907
